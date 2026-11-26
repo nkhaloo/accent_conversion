@@ -1,0 +1,151 @@
+"scale","group","vowel","output_file","model","n_tokens","d_accent","d_timbre","advantage"
+"bark","Both","i","timbre-gujarati11__2301__source-english584__2197__openvoice.wav","openvoice",12,0.616845691074142,0.602074211705561,0.0147714793685806
+"bark","Both","i","timbre-gujarati16__2558__source-english200__667__seed_vc.wav","seed_vc",12,1.06516088202752,0.786381440668872,0.278779441358652
+"bark","Both","i","timbre-gujarati7__1504__source-english200__667__openvoice.wav","openvoice",11,1.05783051335315,0.967217031449727,0.0906134819034249
+"bark","Both","i","timbre-hindi19__2206__source-english584__2197__seed_vc.wav","seed_vc",12,0.572206370338038,0.466531728943553,0.105674641394485
+"bark","Both","i","timbre-hindi26__2354__source-english584__2197__seed_vc.wav","seed_vc",11,0.933485758274061,0.831422698740004,0.102063059534057
+"bark","Both","i","timbre-hindi2__587__source-english584__2197__seed_vc.wav","seed_vc",3,1.41023681164766,0.861198403806242,0.549038407841419
+"bark","Both","u","timbre-gujarati11__2301__source-english584__2197__openvoice.wav","openvoice",3,0.627194477039266,0.847545791806182,-0.220351314766916
+"bark","Both","u","timbre-gujarati16__2558__source-english200__667__seed_vc.wav","seed_vc",3,1.72697917298735,1.53475587961391,0.192223293373441
+"bark","Both","u","timbre-gujarati7__1504__source-english200__667__openvoice.wav","openvoice",3,1.16034964227857,1.34121411363058,-0.180864471352011
+"bark","Both","u","timbre-hindi19__2206__source-english584__2197__seed_vc.wav","seed_vc",3,0.736601168496478,2.09545144334738,-1.3588502748509
+"bark","Both","u","timbre-hindi26__2354__source-english584__2197__seed_vc.wav","seed_vc",3,1.47604934916108,1.83356143359777,-0.357512084436686
+"bark","Both","æ","timbre-gujarati11__2301__source-english584__2197__openvoice.wav","openvoice",6,1.1511303008175,1.07541497175577,0.0757153290617227
+"bark","Both","æ","timbre-gujarati16__2558__source-english200__667__seed_vc.wav","seed_vc",8,2.09961763639925,1.8453581403182,0.254259496081043
+"bark","Both","æ","timbre-gujarati7__1504__source-english200__667__openvoice.wav","openvoice",8,3.13761069665647,2.26547034293389,0.872140353722578
+"bark","Both","æ","timbre-hindi19__2206__source-english584__2197__seed_vc.wav","seed_vc",6,1.09135466035613,1.42037861172599,-0.329023951369859
+"bark","Both","æ","timbre-hindi26__2354__source-english584__2197__seed_vc.wav","seed_vc",6,1.68916463058705,1.60135901223477,0.0878056183522845
+"bark","Both","æ","timbre-hindi2__587__source-english584__2197__seed_vc.wav","seed_vc",3,2.31376275339799,1.94632003040623,0.367442722991768
+"bark","Both","ɑ","timbre-gujarati11__2301__source-english584__2197__openvoice.wav","openvoice",4,2.43161901487457,2.36572891785786,0.0658900970167063
+"bark","Both","ɑ","timbre-gujarati16__2558__source-english200__667__seed_vc.wav","seed_vc",5,2.39856933738549,0.73359380797239,1.6649755294131
+"bark","Both","ɑ","timbre-gujarati7__1504__source-english200__667__openvoice.wav","openvoice",5,2.94112837179716,1.89622895795167,1.04489941384549
+"bark","Both","ɑ","timbre-hindi19__2206__source-english584__2197__seed_vc.wav","seed_vc",5,1.12271602675397,0.867760413224427,0.254955613529547
+"bark","Both","ɑ","timbre-hindi26__2354__source-english584__2197__seed_vc.wav","seed_vc",5,2.15864499707492,1.11484226600669,1.04380273106823
+"bark","Both","ɑ","timbre-hindi2__587__source-english584__2197__seed_vc.wav","seed_vc",3,2.49528970991513,1.79112513182282,0.704164578092311
+"bark","Voice only","i","timbre-gujarati4__610__source-english200__667__seed_vc.wav","seed_vc",12,1.11680534442038,0.966241594124784,0.150563750295592
+"bark","Voice only","i","timbre-gujarati5__1016__source-english200__667__seed_vc.wav","seed_vc",11,0.656848511182932,0.90450696936469,-0.247658458181758
+"bark","Voice only","i","timbre-gujarati8__1678__source-english200__667__openvoice.wav","openvoice",11,1.08848446520168,0.889057383272958,0.199427081928721
+"bark","Voice only","i","timbre-hindi10__1202__source-english200__667__seed_vc.wav","seed_vc",11,1.30944108692292,0.856411813989882,0.453029272933036
+"bark","Voice only","i","timbre-hindi13__1633__source-english200__667__seed_vc.wav","seed_vc",11,0.681484120238043,0.671649751361973,0.0098343688760703
+"bark","Voice only","i","timbre-hindi16__1966__source-english584__2197__seed_vc.wav","seed_vc",13,1.07969779062855,0.59904947787485,0.480648312753705
+"bark","Voice only","i","timbre-hindi19__2206__source-english584__2197__openvoice.wav","openvoice",11,0.616136129577918,0.629821515074874,-0.0136853854969559
+"bark","Voice only","i","timbre-hindi21__2236__source-english584__2197__seed_vc.wav","seed_vc",12,0.790217526919357,0.858459474470117,-0.0682419475507599
+"bark","Voice only","u","timbre-gujarati4__610__source-english200__667__seed_vc.wav","seed_vc",3,1.90610311601043,2.02285964029223,-0.116756524281795
+"bark","Voice only","u","timbre-gujarati5__1016__source-english200__667__seed_vc.wav","seed_vc",3,1.49403702743799,2.13157591430679,-0.637538886868799
+"bark","Voice only","u","timbre-gujarati8__1678__source-english200__667__openvoice.wav","openvoice",3,1.37752134047751,3.67144209108994,-2.29392075061243
+"bark","Voice only","u","timbre-hindi10__1202__source-english200__667__seed_vc.wav","seed_vc",3,1.09028438718379,0.905692626775681,0.184591760408105
+"bark","Voice only","u","timbre-hindi13__1633__source-english200__667__seed_vc.wav","seed_vc",3,1.0466770350278,2.0005324239329,-0.953855388905097
+"bark","Voice only","u","timbre-hindi16__1966__source-english584__2197__seed_vc.wav","seed_vc",3,0.882311533841215,0.890144141119063,-0.00783260727784829
+"bark","Voice only","u","timbre-hindi19__2206__source-english584__2197__openvoice.wav","openvoice",3,0.730962138303327,2.09942516102274,-1.36846302271942
+"bark","Voice only","u","timbre-hindi21__2236__source-english584__2197__seed_vc.wav","seed_vc",3,0.447996104518302,0.679086001269188,-0.231089896750886
+"bark","Voice only","æ","timbre-gujarati4__610__source-english200__667__seed_vc.wav","seed_vc",8,2.78800231153318,1.07999216228375,1.70801014924943
+"bark","Voice only","æ","timbre-gujarati5__1016__source-english200__667__seed_vc.wav","seed_vc",8,1.45468608525152,1.51082157879994,-0.0561354935484202
+"bark","Voice only","æ","timbre-gujarati8__1678__source-english200__667__openvoice.wav","openvoice",8,1.81901960861049,1.44453813759593,0.374481471014563
+"bark","Voice only","æ","timbre-hindi10__1202__source-english200__667__seed_vc.wav","seed_vc",8,2.28740864255748,1.05408442998932,1.23332421256816
+"bark","Voice only","æ","timbre-hindi13__1633__source-english200__667__seed_vc.wav","seed_vc",8,1.69435435158558,1.08602339030562,0.608330961279967
+"bark","Voice only","æ","timbre-hindi16__1966__source-english584__2197__seed_vc.wav","seed_vc",6,1.1746174642404,1.24528883865627,-0.0706713744158658
+"bark","Voice only","æ","timbre-hindi19__2206__source-english584__2197__openvoice.wav","openvoice",7,1.10518253891847,1.18070229004334,-0.0755197511248729
+"bark","Voice only","æ","timbre-hindi21__2236__source-english584__2197__seed_vc.wav","seed_vc",6,1.23149829255632,1.38173810017881,-0.150239807622497
+"bark","Voice only","ɑ","timbre-gujarati4__610__source-english200__667__seed_vc.wav","seed_vc",4,3.8019692485983,3.42448150205746,0.377487746540839
+"bark","Voice only","ɑ","timbre-gujarati5__1016__source-english200__667__seed_vc.wav","seed_vc",5,2.76896557858554,1.17453953427338,1.59442604431216
+"bark","Voice only","ɑ","timbre-gujarati8__1678__source-english200__667__openvoice.wav","openvoice",5,2.47612242008914,1.61833915228217,0.857783267806969
+"bark","Voice only","ɑ","timbre-hindi10__1202__source-english200__667__seed_vc.wav","seed_vc",5,1.84989979701963,0.933297799869153,0.916601997150475
+"bark","Voice only","ɑ","timbre-hindi13__1633__source-english200__667__seed_vc.wav","seed_vc",5,1.74929001440372,0.947610776913291,0.801679237490424
+"bark","Voice only","ɑ","timbre-hindi16__1966__source-english584__2197__seed_vc.wav","seed_vc",4,2.03595066362495,2.47498569394071,-0.439035030315757
+"bark","Voice only","ɑ","timbre-hindi19__2206__source-english584__2197__openvoice.wav","openvoice",5,1.45779824333857,1.06070265842547,0.397095584913103
+"bark","Voice only","ɑ","timbre-hindi21__2236__source-english584__2197__seed_vc.wav","seed_vc",4,2.91831240656158,2.31339166886324,0.604920737698339
+"bark","Neither","i","timbre-gujarati13__2409__source-english200__667__openvoice.wav","openvoice",12,1.00883776334367,0.911678274018982,0.0971594893246849
+"bark","Neither","i","timbre-gujarati17__2824__source-english200__667__openvoice.wav","openvoice",11,0.825917223421661,0.858906708917948,-0.0329894854962868
+"bark","Neither","i","timbre-gujarati9__2041__source-english584__2197__openvoice.wav","openvoice",12,0.545074833282275,0.532429189373684,0.0126456439085908
+"bark","Neither","i","timbre-hindi12__1440__source-english200__667__openvoice.wav","openvoice",12,1.13544894188466,1.0531398066302,0.0823091352544628
+"bark","Neither","i","timbre-hindi13__1633__source-english200__667__openvoice.wav","openvoice",11,0.862346514787487,0.835358134555115,0.0269883802323714
+"bark","Neither","u","timbre-gujarati13__2409__source-english200__667__openvoice.wav","openvoice",3,1.82114630687051,2.48946706064938,-0.668320753778869
+"bark","Neither","u","timbre-gujarati17__2824__source-english200__667__openvoice.wav","openvoice",3,0.606832522857199,1.88451837428176,-1.27768585142456
+"bark","Neither","u","timbre-gujarati9__2041__source-english584__2197__openvoice.wav","openvoice",3,0.392406233128485,1.04440014921146,-0.651993916082978
+"bark","Neither","u","timbre-hindi12__1440__source-english200__667__openvoice.wav","openvoice",3,1.60687530721185,1.17330392233325,0.433571384878604
+"bark","Neither","u","timbre-hindi13__1633__source-english200__667__openvoice.wav","openvoice",3,0.819477703603621,2.77152996528247,-1.95205226167885
+"bark","Neither","æ","timbre-gujarati13__2409__source-english200__667__openvoice.wav","openvoice",8,2.29442987279607,1.205547634532,1.08888223826408
+"bark","Neither","æ","timbre-gujarati17__2824__source-english200__667__openvoice.wav","openvoice",8,2.56361371633228,1.24803169967386,1.31558201665842
+"bark","Neither","æ","timbre-gujarati9__2041__source-english584__2197__openvoice.wav","openvoice",7,1.17983918538925,0.705351556972246,0.474487628417
+"bark","Neither","æ","timbre-hindi12__1440__source-english200__667__openvoice.wav","openvoice",8,2.2835125119054,2.1416581591584,0.141854352747001
+"bark","Neither","æ","timbre-hindi13__1633__source-english200__667__openvoice.wav","openvoice",8,2.1834495196204,1.51938381076172,0.664065708858672
+"bark","Neither","ɑ","timbre-gujarati13__2409__source-english200__667__openvoice.wav","openvoice",5,2.70555459505598,1.81325231779236,0.89230227726362
+"bark","Neither","ɑ","timbre-gujarati17__2824__source-english200__667__openvoice.wav","openvoice",5,2.51343577063353,1.39878483144568,1.11465093918785
+"bark","Neither","ɑ","timbre-gujarati9__2041__source-english584__2197__openvoice.wav","openvoice",5,2.29268124733984,1.61849360159162,0.674187645748222
+"bark","Neither","ɑ","timbre-hindi12__1440__source-english200__667__openvoice.wav","openvoice",5,2.39296374205956,1.58200444826079,0.810959293798763
+"bark","Neither","ɑ","timbre-hindi13__1633__source-english200__667__openvoice.wav","openvoice",5,2.33470514536596,1.20939374506505,1.12531140030091
+"lobanov","Both","i","timbre-gujarati11__2301__source-english584__2197__openvoice.wav","openvoice",12,0.426118887603525,0.427059211293142,-0.000940323689616052
+"lobanov","Both","i","timbre-gujarati16__2558__source-english200__667__seed_vc.wav","seed_vc",12,0.698617052332964,0.521439268941664,0.1771777833913
+"lobanov","Both","i","timbre-gujarati7__1504__source-english200__667__openvoice.wav","openvoice",11,0.795064978044392,0.876499447265367,-0.081434469220975
+"lobanov","Both","i","timbre-hindi19__2206__source-english584__2197__seed_vc.wav","seed_vc",12,0.490657770702241,0.26250457018908,0.228153200513161
+"lobanov","Both","i","timbre-hindi26__2354__source-english584__2197__seed_vc.wav","seed_vc",11,0.53099522049078,0.6656497869873,-0.13465456649652
+"lobanov","Both","i","timbre-hindi2__587__source-english584__2197__seed_vc.wav","seed_vc",3,0.824972835388304,0.543482877345871,0.281489958042433
+"lobanov","Both","u","timbre-gujarati11__2301__source-english584__2197__openvoice.wav","openvoice",3,0.451865395978612,0.485807345620639,-0.0339419496420276
+"lobanov","Both","u","timbre-gujarati16__2558__source-english200__667__seed_vc.wav","seed_vc",3,0.818016393871747,0.710591311639317,0.10742508223243
+"lobanov","Both","u","timbre-gujarati7__1504__source-english200__667__openvoice.wav","openvoice",3,0.476075200702771,0.563953404712111,-0.08787820400934
+"lobanov","Both","u","timbre-hindi19__2206__source-english584__2197__seed_vc.wav","seed_vc",3,0.36228459253474,1.09367147677809,-0.731386884243347
+"lobanov","Both","u","timbre-hindi26__2354__source-english584__2197__seed_vc.wav","seed_vc",3,0.743708355727089,0.786268806888704,-0.0425604511616149
+"lobanov","Both","æ","timbre-gujarati11__2301__source-english584__2197__openvoice.wav","openvoice",6,0.878648541145952,0.820181848513911,0.0584666926320406
+"lobanov","Both","æ","timbre-gujarati16__2558__source-english200__667__seed_vc.wav","seed_vc",8,1.3350258170892,1.44322681924393,-0.108201002154733
+"lobanov","Both","æ","timbre-gujarati7__1504__source-english200__667__openvoice.wav","openvoice",8,1.29329230113723,1.43603048878994,-0.142738187652706
+"lobanov","Both","æ","timbre-hindi19__2206__source-english584__2197__seed_vc.wav","seed_vc",6,0.506600949594909,0.667400003413619,-0.16079905381871
+"lobanov","Both","æ","timbre-hindi26__2354__source-english584__2197__seed_vc.wav","seed_vc",6,1.07149588211893,0.714165376106492,0.357330506012437
+"lobanov","Both","æ","timbre-hindi2__587__source-english584__2197__seed_vc.wav","seed_vc",3,1.37985914697956,0.818474266436232,0.561384880543329
+"lobanov","Both","ɑ","timbre-gujarati11__2301__source-english584__2197__openvoice.wav","openvoice",4,1.22711852219231,1.30862699793577,-0.0815084757434635
+"lobanov","Both","ɑ","timbre-gujarati16__2558__source-english200__667__seed_vc.wav","seed_vc",5,0.494649513160881,0.460455573881134,0.0341939392797465
+"lobanov","Both","ɑ","timbre-gujarati7__1504__source-english200__667__openvoice.wav","openvoice",5,1.45205414843064,1.3817196887817,0.0703344596489381
+"lobanov","Both","ɑ","timbre-hindi19__2206__source-english584__2197__seed_vc.wav","seed_vc",5,0.561709846448257,0.392285291582846,0.169424554865411
+"lobanov","Both","ɑ","timbre-hindi26__2354__source-english584__2197__seed_vc.wav","seed_vc",5,0.503292421073965,0.463495073523853,0.0397973475501114
+"lobanov","Both","ɑ","timbre-hindi2__587__source-english584__2197__seed_vc.wav","seed_vc",3,1.56055926777072,0.86725898364418,0.693300284126536
+"lobanov","Voice only","i","timbre-gujarati4__610__source-english200__667__seed_vc.wav","seed_vc",12,0.883077553150787,0.772511631954648,0.110565921196139
+"lobanov","Voice only","i","timbre-gujarati5__1016__source-english200__667__seed_vc.wav","seed_vc",11,0.80952733821408,0.549736143424899,0.259791194789182
+"lobanov","Voice only","i","timbre-gujarati8__1678__source-english200__667__openvoice.wav","openvoice",11,0.690213616261699,0.588661055823225,0.101552560438474
+"lobanov","Voice only","i","timbre-hindi10__1202__source-english200__667__seed_vc.wav","seed_vc",11,1.03420812678236,0.639855997797325,0.394352128985035
+"lobanov","Voice only","i","timbre-hindi13__1633__source-english200__667__seed_vc.wav","seed_vc",11,0.86778000978308,0.539069721686422,0.328710288096658
+"lobanov","Voice only","i","timbre-hindi16__1966__source-english584__2197__seed_vc.wav","seed_vc",13,0.303577720841744,0.264433296955704,0.0391444238860398
+"lobanov","Voice only","i","timbre-hindi19__2206__source-english584__2197__openvoice.wav","openvoice",11,0.469310804884216,0.36459046324653,0.104720341637686
+"lobanov","Voice only","i","timbre-hindi21__2236__source-english584__2197__seed_vc.wav","seed_vc",12,0.265990077801174,0.43343953048554,-0.167449452684367
+"lobanov","Voice only","u","timbre-gujarati4__610__source-english200__667__seed_vc.wav","seed_vc",3,1.21880527401744,0.694172248985725,0.524633025031713
+"lobanov","Voice only","u","timbre-gujarati5__1016__source-english200__667__seed_vc.wav","seed_vc",3,0.843812382712855,0.807985394867937,0.0358269878449178
+"lobanov","Voice only","u","timbre-gujarati8__1678__source-english200__667__openvoice.wav","openvoice",3,0.60638385539625,1.75759992652741,-1.15121607113116
+"lobanov","Voice only","u","timbre-hindi10__1202__source-english200__667__seed_vc.wav","seed_vc",3,0.39882632709904,0.459228001538256,-0.0604016744392169
+"lobanov","Voice only","u","timbre-hindi13__1633__source-english200__667__seed_vc.wav","seed_vc",3,0.480701172190784,0.58857609434922,-0.107874922158436
+"lobanov","Voice only","u","timbre-hindi16__1966__source-english584__2197__seed_vc.wav","seed_vc",3,0.239323782515873,0.655552605104344,-0.416228822588471
+"lobanov","Voice only","u","timbre-hindi19__2206__source-english584__2197__openvoice.wav","openvoice",3,0.481349685013207,0.82989073197773,-0.348541046964524
+"lobanov","Voice only","u","timbre-hindi21__2236__source-english584__2197__seed_vc.wav","seed_vc",3,0.14758435429859,0.400305458899602,-0.252721104601012
+"lobanov","Voice only","æ","timbre-gujarati4__610__source-english200__667__seed_vc.wav","seed_vc",8,0.893507105237404,0.847385681270591,0.0461214239668132
+"lobanov","Voice only","æ","timbre-gujarati5__1016__source-english200__667__seed_vc.wav","seed_vc",8,1.43584933144991,1.01977688837445,0.416072443075459
+"lobanov","Voice only","æ","timbre-gujarati8__1678__source-english200__667__openvoice.wav","openvoice",8,0.959195815029232,0.825461867376665,0.133733947652567
+"lobanov","Voice only","æ","timbre-hindi10__1202__source-english200__667__seed_vc.wav","seed_vc",8,0.790496579416753,0.736617726258361,0.0538788531583918
+"lobanov","Voice only","æ","timbre-hindi13__1633__source-english200__667__seed_vc.wav","seed_vc",8,1.02219076496705,0.839100140212274,0.183090624754775
+"lobanov","Voice only","æ","timbre-hindi16__1966__source-english584__2197__seed_vc.wav","seed_vc",6,0.666061121538438,0.632888274832627,0.0331728467058103
+"lobanov","Voice only","æ","timbre-hindi19__2206__source-english584__2197__openvoice.wav","openvoice",7,0.611453459271599,0.520520973421697,0.0909324858499025
+"lobanov","Voice only","æ","timbre-hindi21__2236__source-english584__2197__seed_vc.wav","seed_vc",6,0.574329359923523,0.622752292760031,-0.0484229328365082
+"lobanov","Voice only","ɑ","timbre-gujarati4__610__source-english200__667__seed_vc.wav","seed_vc",4,1.66861828876205,1.72605744879833,-0.0574391600362821
+"lobanov","Voice only","ɑ","timbre-gujarati5__1016__source-english200__667__seed_vc.wav","seed_vc",5,0.709709084375857,0.62324671558274,0.0864623687931169
+"lobanov","Voice only","ɑ","timbre-gujarati8__1678__source-english200__667__openvoice.wav","openvoice",5,0.969405869427363,0.82589397527421,0.143511894153153
+"lobanov","Voice only","ɑ","timbre-hindi10__1202__source-english200__667__seed_vc.wav","seed_vc",5,1.00920044678652,0.594418623124848,0.414781823661673
+"lobanov","Voice only","ɑ","timbre-hindi13__1633__source-english200__667__seed_vc.wav","seed_vc",5,1.10146536304442,0.942262660903007,0.159202702141409
+"lobanov","Voice only","ɑ","timbre-hindi16__1966__source-english584__2197__seed_vc.wav","seed_vc",4,0.867288749947532,0.892867242716324,-0.0255784927687918
+"lobanov","Voice only","ɑ","timbre-hindi19__2206__source-english584__2197__openvoice.wav","openvoice",5,0.527142359659128,0.577024765930756,-0.0498824062716279
+"lobanov","Voice only","ɑ","timbre-hindi21__2236__source-english584__2197__seed_vc.wav","seed_vc",4,1.15836910162329,1.03832947455033,0.120039627072957
+"lobanov","Neither","i","timbre-gujarati13__2409__source-english200__667__openvoice.wav","openvoice",12,0.899222360817858,0.719632163600122,0.179590197217736
+"lobanov","Neither","i","timbre-gujarati17__2824__source-english200__667__openvoice.wav","openvoice",11,0.916554147386097,0.745630541092051,0.170923606294046
+"lobanov","Neither","i","timbre-gujarati9__2041__source-english584__2197__openvoice.wav","openvoice",12,0.453684306834733,0.53969560112813,-0.0860112942933969
+"lobanov","Neither","i","timbre-hindi12__1440__source-english200__667__openvoice.wav","openvoice",12,0.745021171210369,0.711640855054597,0.0333803161557722
+"lobanov","Neither","i","timbre-hindi13__1633__source-english200__667__openvoice.wav","openvoice",11,0.830583993994859,0.79860784594082,0.0319761480540397
+"lobanov","Neither","u","timbre-gujarati13__2409__source-english200__667__openvoice.wav","openvoice",3,1.20604877179347,0.774042538327116,0.432006233466352
+"lobanov","Neither","u","timbre-gujarati17__2824__source-english200__667__openvoice.wav","openvoice",3,0.335098184946156,0.635346727256605,-0.300248542310449
+"lobanov","Neither","u","timbre-gujarati9__2041__source-english584__2197__openvoice.wav","openvoice",3,0.503544664060994,0.509372314138739,-0.00582765007774418
+"lobanov","Neither","u","timbre-hindi12__1440__source-english200__667__openvoice.wav","openvoice",3,0.830687002624649,0.609366806333687,0.221320196290962
+"lobanov","Neither","u","timbre-hindi13__1633__source-english200__667__openvoice.wav","openvoice",3,0.446389358183874,0.63684536000886,-0.190456001824986
+"lobanov","Neither","æ","timbre-gujarati13__2409__source-english200__667__openvoice.wav","openvoice",8,1.10337351838209,1.15254603540687,-0.0491725170247794
+"lobanov","Neither","æ","timbre-gujarati17__2824__source-english200__667__openvoice.wav","openvoice",8,1.14872331076752,1.16663033353177,-0.0179070227642528
+"lobanov","Neither","æ","timbre-gujarati9__2041__source-english584__2197__openvoice.wav","openvoice",7,0.408282647311635,0.629837958760899,-0.221555311449264
+"lobanov","Neither","æ","timbre-hindi12__1440__source-english200__667__openvoice.wav","openvoice",8,1.17248334696799,1.12460924471644,0.0478741022515496
+"lobanov","Neither","æ","timbre-hindi13__1633__source-english200__667__openvoice.wav","openvoice",8,0.943506687303986,0.883036433789866,0.0604702535141198
+"lobanov","Neither","ɑ","timbre-gujarati13__2409__source-english200__667__openvoice.wav","openvoice",5,1.49304729696883,1.58785802772917,-0.0948107307603364
+"lobanov","Neither","ɑ","timbre-gujarati17__2824__source-english200__667__openvoice.wav","openvoice",5,1.41493714127977,0.97367685810022,0.441260283179554
+"lobanov","Neither","ɑ","timbre-gujarati9__2041__source-english584__2197__openvoice.wav","openvoice",5,1.23622157793695,1.36155906008396,-0.125337482147003
+"lobanov","Neither","ɑ","timbre-hindi12__1440__source-english200__667__openvoice.wav","openvoice",5,1.15772730424131,0.965257745419058,0.192469558822249
+"lobanov","Neither","ɑ","timbre-hindi13__1633__source-english200__667__openvoice.wav","openvoice",5,1.02260397302445,0.846836126165522,0.175767846858924
