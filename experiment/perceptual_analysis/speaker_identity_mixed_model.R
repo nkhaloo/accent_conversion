@@ -48,22 +48,25 @@ analysis_data$item <- interaction(
     drop=TRUE
 )
 
-# Positive slopes indicate more same-speaker judgments for the Voice reference
-# (timbre) than for the Accent reference (source/style).
-analysis_data$voice_vs_accent <- ifelse(
-    analysis_data$condition == "Output-Timbre", 0.5, -0.5
+# Match the accent experiment: positive slopes indicate more same-speaker
+# judgments for the Accent reference than for the Voice reference.
+analysis_data$accent_vs_voice <- ifelse(
+    analysis_data$condition == "Output-Style", 0.5, -0.5
 )
 analysis_data$model_tier <- interaction(
     analysis_data$model, analysis_data$tier, sep=" / ", drop=TRUE
 )
+# OpenVoice is the baseline within each tier. The interaction coefficients
+# test SeedVC minus OpenVoice in the trial-type difference for that tier.
 analysis_data$seedvc <- as.integer(analysis_data$model == "SeedVC")
-analysis_data$seedvc_voice_vs_accent <-
-    analysis_data$seedvc * analysis_data$voice_vs_accent
+analysis_data$seedvc_accent_vs_voice <-
+    analysis_data$seedvc * analysis_data$accent_vs_voice
 
 speaker_identity_model <- glmer(
-    same_speaker ~ 0 + model_tier + model_tier:voice_vs_accent +
-        (1 + voice_vs_accent | participant) +
-        (1 + voice_vs_accent | item),
+    same_speaker ~ 0 + model_tier + tier:accent_vs_voice +
+        tier:seedvc_accent_vs_voice +
+        (1 + accent_vs_voice | participant) +
+        (1 + accent_vs_voice | item),
     data=analysis_data,
     family=binomial,
     control=glmerControl(
@@ -72,30 +75,11 @@ speaker_identity_model <- glmer(
     )
 )
 
-cat("WITHIN EACH MODEL AND TIER: Voice minus Accent (log odds)\n")
+# One fit and one summary. tier:accent_vs_voice gives OpenVoice's trial-type
+# difference; tier:seedvc_accent_vs_voice gives SeedVC's additional difference.
 print(summary(speaker_identity_model))
-
-# Equivalent parameterization for testing SeedVC's additional separation.
-speaker_identity_comparison_model <- update(
-    speaker_identity_model,
-    . ~ 0 + model_tier + tier:voice_vs_accent +
-        tier:seedvc_voice_vs_accent +
-        (1 + voice_vs_accent | participant) + (1 + voice_vs_accent | item)
-)
-cat("\nBETWEEN MODELS: seedvc_voice_vs_accent tests SeedVC's gap minus OpenVoice's\n")
-print(summary(speaker_identity_comparison_model))
-
-# The claim that SeedVC receives more Yes responses on Output-Voice trials
-# is distinct from the claim that it has a larger Voice-minus-Accent gap.
-speaker_identity_pairing_model <- update(
-    speaker_identity_model,
-    . ~ 0 + tier:condition + tier:condition:seedvc +
-        (1 + voice_vs_accent | participant) + (1 + voice_vs_accent | item)
-)
-cat("\nWITHIN EACH PAIRING: seedvc tests SeedVC minus OpenVoice\n")
-print(summary(speaker_identity_pairing_model))
 cat("\nAll summary p-values are unadjusted Wald tests.\n")
-cat("\nSingular fit:", isSingular(speaker_identity_model), "\n")
+cat("Singular fit:", isSingular(speaker_identity_model), "\n")
 cat("Observations:", nrow(analysis_data), "\n")
 cat("Participants:", nlevels(analysis_data$participant), "\n")
 cat("Items:", nlevels(analysis_data$item), "\n")

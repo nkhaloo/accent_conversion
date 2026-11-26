@@ -83,7 +83,7 @@ def copy_extreme(ranked, model_name: str):
 
 
 def plot_rankings(ov_ranked, svc_ranked):
-    fig = plt.figure(figsize=(24, 10))
+    fig = plt.figure(figsize=(24, 16))
     gs = gridspec.GridSpec(1, 2, wspace=0.35)
 
     for ax_idx, (ranked, title) in enumerate(
@@ -104,10 +104,11 @@ def plot_rankings(ov_ranked, svc_ranked):
 
         bars = ax.barh(range(n), sims, color=colors)
         ax.set_yticks(range(n))
-        ax.set_yticklabels(labels, fontsize=7)
+        ax.set_yticklabels(labels, fontsize=15)
         ax.invert_yaxis()
-        ax.set_xlabel("Cosine Similarity")
-        ax.set_title(f"{title}\nSpeaker Similarity Ranking", fontsize=11)
+        ax.set_xlabel("Cosine Similarity", fontsize=24)
+        ax.tick_params(axis="x", labelsize=20)
+        ax.set_title(f"{title}\nSpeaker Similarity Ranking", fontsize=24)
         ax.set_xlim(0, 1.05)
 
 
@@ -122,10 +123,10 @@ def plot_rankings(ov_ranked, svc_ranked):
         Patch(color="#e74c3c", label=f"Bottom {N_EXTREME}"),
         Patch(color="#95a5a6", label="Middle"),
     ]
-    fig.legend(handles=legend_els, loc="lower center", ncol=3, fontsize=9,
+    fig.legend(handles=legend_els, loc="lower center", ncol=3, fontsize=22,
                bbox_to_anchor=(0.5, 0.01))
 
-    fig.tight_layout()
+    fig.subplots_adjust(bottom=0.12)
     out_path = OUT_DIR / "similarity_rankings.png"
     fig.savefig(out_path, dpi=150, bbox_inches="tight")
     print(f"Saved figure → {out_path}")

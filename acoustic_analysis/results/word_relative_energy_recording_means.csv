@@ -1,0 +1,217 @@
+group,audio,phone_class,mean_deficit_db,n_tokens
+accent_reference,source_audio/style_reference/english200__667.wav,Obstruents,9.72551136328769,90
+accent_reference,source_audio/style_reference/english200__667.wav,Sonorant group,3.3028725615190315,31
+accent_reference,source_audio/style_reference/english200__667.wav,Vowels,0.661850597521264,74
+accent_reference,source_audio/style_reference/english584__2197.wav,Obstruents,12.71984805950308,88
+accent_reference,source_audio/style_reference/english584__2197.wav,Sonorant group,5.143634448788583,30
+accent_reference,source_audio/style_reference/english584__2197.wav,Vowels,0.4555245389445217,69
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,Obstruents,10.638503601002354,86
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,Sonorant group,4.721674496504355,31
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,Vowels,0.5954574124164664,72
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,Obstruents,8.73260967908608,89
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,Sonorant group,4.90759314684826,32
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,Vowels,1.0511422760330735,75
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,Obstruents,8.678989618188773,90
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,Sonorant group,5.146169483508263,32
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,Vowels,0.9591096004374052,73
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,Obstruents,10.522032798448326,86
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,Sonorant group,5.125981748728036,32
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,Vowels,0.8359171228538311,74
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,Obstruents,8.616115440020149,87
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,Sonorant group,4.196828298759585,31
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,Vowels,1.1713152121045594,74
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,Obstruents,11.884474423986726,82
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,Sonorant group,6.466029488085816,27
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,Vowels,1.0797964525748838,73
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,Obstruents,9.82313244977068,90
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,Sonorant group,4.219344972162131,31
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,Vowels,1.0045444030173447,75
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,Obstruents,9.763403172963512,87
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,Sonorant group,4.3512779215908415,31
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,Vowels,0.8484232672182932,74
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,Obstruents,13.263537974203743,80
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,Sonorant group,4.333387418236699,29
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,Vowels,0.6089545956404883,71
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,Obstruents,10.11204151673582,89
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,Sonorant group,5.60947943546544,30
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,Vowels,1.21693788635888,72
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,Obstruents,9.985526912305563,87
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,Sonorant group,5.165837593763549,30
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,Vowels,0.7602823008451042,73
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,Obstruents,9.044439638139067,89
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,Sonorant group,4.920093515527357,32
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,Vowels,0.9574789376399393,74
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,Obstruents,11.501076458702503,83
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,Sonorant group,5.1949043693769825,31
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,Vowels,0.39494751228766817,72
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,Obstruents,9.266212856082104,90
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,Sonorant group,5.185159282079334,32
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,Vowels,1.197895434609492,76
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,Obstruents,10.161304475826942,88
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,Sonorant group,4.541856595836538,32
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,Vowels,1.038626028168991,76
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,Obstruents,9.799718366970373,87
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,Sonorant group,5.996663536096466,32
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,Vowels,0.9668458133608797,74
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,Obstruents,9.857315981668263,85
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,Sonorant group,4.86306317681184,30
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,Vowels,0.9964865116109184,67
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,Obstruents,11.28565136272074,88
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,Sonorant group,6.728452486463437,30
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,Vowels,1.1448228986547058,68
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,Obstruents,9.569744579212324,89
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,Sonorant group,3.864237419279642,32
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,Vowels,0.897943779884398,74
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,Obstruents,10.190446894929403,89
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,Sonorant group,3.9244225603846625,33
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,Vowels,0.64996939326542,75
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,Obstruents,10.311865271724567,88
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,Sonorant group,3.6531354366994613,32
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,Vowels,0.7819956396960904,74
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,Obstruents,10.192779075726117,87
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,Sonorant group,5.581734960446651,35
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,Vowels,0.8967585061544451,74
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,Obstruents,9.043808804699433,87
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,Sonorant group,5.1453427018337035,34
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,Vowels,1.1318703671314105,74
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,Obstruents,12.4961898459578,87
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,Sonorant group,4.956229692823632,34
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,Vowels,1.033221448109181,76
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,Obstruents,9.442071893592345,87
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,Sonorant group,4.87416891524383,32
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,Vowels,0.6770234786908791,73
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,Obstruents,9.826603326890057,89
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,Sonorant group,5.179549845120489,32
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,Vowels,0.6543566234486082,73
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,Obstruents,11.744567603601459,89
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,Sonorant group,5.952242442804217,34
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,Vowels,0.6174129469371086,75
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,Obstruents,9.938735506351476,87
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,Sonorant group,4.967662886830858,34
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,Vowels,0.38875931727043805,76
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,Obstruents,11.500552871664008,89
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,Sonorant group,5.201625882466843,33
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,Vowels,0.49662055948096223,75
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,Obstruents,11.246875255030101,88
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,Sonorant group,4.92424332732585,32
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,Vowels,0.8820184731843975,75
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,Obstruents,11.457512432290748,89
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,Sonorant group,4.898351944312552,34
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,Vowels,0.5150435300848928,71
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,Obstruents,11.290343972435195,89
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,Sonorant group,5.0183223527423655,35
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,Vowels,0.9630644025120239,75
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,Obstruents,7.7210187352018815,88
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,Sonorant group,2.965567487810846,34
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,Vowels,0.7435091928555547,74
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,Obstruents,10.121327680647532,90
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,Sonorant group,4.457750238936491,35
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,Vowels,0.9771146323719622,74
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,Obstruents,9.776011935066037,87
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,Sonorant group,5.077440031326365,32
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,Vowels,0.770685959537126,69
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,Obstruents,15.151237276167747,81
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,Sonorant group,5.160771097183845,33
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,Vowels,0.6013165754766122,71
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,Obstruents,10.131716964665557,87
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,Sonorant group,6.452097865209331,32
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,Vowels,0.8373687851353875,77
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,Obstruents,11.65424778413474,87
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,Sonorant group,4.5931704927427575,30
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,Vowels,0.6361189667615967,74
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,Obstruents,12.509928497573242,82
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,Sonorant group,5.5601651167721,30
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,Vowels,1.1777508754330752,66
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,Obstruents,12.124033109649465,86
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,Sonorant group,4.914836443433261,32
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,Vowels,1.0970492735391235,69
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,Obstruents,8.968573660274272,89
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,Sonorant group,4.347165920594477,34
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,Vowels,0.5584526939325167,76
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,Obstruents,10.973535781367024,87
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,Sonorant group,4.643678037403385,30
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,Vowels,0.5439532993595179,65
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,Obstruents,11.138327362506267,88
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,Sonorant group,7.780647482021636,30
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,Vowels,0.7527229879781437,69
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,Obstruents,11.600178525284067,89
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,Sonorant group,4.2721872240040994,34
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,Vowels,0.8980252167619072,71
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,Obstruents,8.666711815205081,89
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,Sonorant group,4.6587096087808355,31
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,Vowels,1.387623479089597,74
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,Obstruents,10.324679867874062,85
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,Sonorant group,4.926787121187672,32
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,Vowels,0.5532799005960636,74
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,Obstruents,11.430342456117256,89
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,Sonorant group,4.400443858619337,35
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,Vowels,0.4139802542266085,76
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,Obstruents,9.671042013183198,89
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,Sonorant group,4.589415625322908,35
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,Vowels,0.9829588730679396,74
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,Obstruents,9.56999180674227,90
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,Sonorant group,3.6384300968410663,34
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,Vowels,0.7160295055423231,74
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,Obstruents,10.480922543038346,90
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,Sonorant group,4.862276105973711,34
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,Vowels,0.7056997138475545,73
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,Obstruents,9.677389308869827,90
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,Sonorant group,4.802858609895665,35
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,Vowels,0.5658238045612937,75
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,Obstruents,10.325287182308847,89
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,Sonorant group,5.608239992894292,32
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,Vowels,1.5357892959546044,59
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,Obstruents,7.983516436769072,87
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,Sonorant group,4.572449079658358,33
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,Vowels,0.921153202551363,75
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,Obstruents,8.11732925486433,89
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,Sonorant group,4.894397919192166,35
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,Vowels,0.9767778573873104,73
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,Obstruents,10.681098044997183,88
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,Sonorant group,4.978730818986706,32
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,Vowels,0.6897909660664782,73
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,Obstruents,11.099620812672606,87
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,Sonorant group,4.4747912124572125,35
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,Vowels,0.7894653605651389,73
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,Obstruents,10.701550987137791,89
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,Sonorant group,5.266280677787928,31
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,Vowels,0.7742827310065405,67
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,Obstruents,10.999584085436249,78
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,Sonorant group,4.821831916890015,29
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,Vowels,0.8332427379489052,70
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,Obstruents,9.878481787084047,90
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,Sonorant group,4.335277249554736,33
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,Vowels,0.7810435827977027,74
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,Obstruents,10.159154616057254,89
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,Sonorant group,5.254629635193513,35
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,Vowels,0.745745620932929,75
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,Obstruents,12.896584354822224,86
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,Sonorant group,6.537467320080712,34
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,Vowels,0.7754518024585321,69
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,Obstruents,10.410650284164417,85
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,Sonorant group,5.759870729400623,32
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,Vowels,0.4114864737792473,75
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,Obstruents,11.519067331978727,90
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,Sonorant group,4.880187951562017,35
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,Vowels,0.6892065358551756,76
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,Obstruents,11.77295585573251,85
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,Sonorant group,5.8458621486159,32
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,Vowels,0.532578385051873,75
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,Obstruents,12.099972687077106,89
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,Sonorant group,6.737912652604225,32
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,Vowels,0.7061407100052557,66
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,Obstruents,11.8045329170176,90
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,Sonorant group,4.993271316345391,31
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,Vowels,0.8916229780366326,74
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,Obstruents,8.647222974470681,89
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,Sonorant group,3.9342048550285873,35
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,Vowels,0.9394956442671829,76
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,Obstruents,9.96446892909314,85
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,Sonorant group,4.972412722158324,33
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,Vowels,0.7034372649723453,71
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,Obstruents,9.180449124443383,87
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,Sonorant group,5.178510330313327,33
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,Vowels,0.8399893360357206,73
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,Obstruents,10.42206976727963,87
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,Sonorant group,4.058293680257655,32
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,Vowels,0.48220435123433647,76

@@ -1,0 +1,793 @@
+group,audio,feature,mean_value,n_tokens,feature_label
+accent_reference,source_audio/style_reference/english200__667.wav,CPP,21.725262191803104,76,CPP (dB)
+accent_reference,source_audio/style_reference/english584__2197.wav,CPP,19.41759439017841,77,CPP (dB)
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,CPP,19.0820968485569,77,CPP (dB)
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,CPP,19.101248638479895,77,CPP (dB)
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,CPP,18.141546738576857,77,CPP (dB)
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,CPP,18.939153275942456,76,CPP (dB)
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,CPP,17.167786838412106,77,CPP (dB)
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,CPP,17.15661324951558,77,CPP (dB)
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,CPP,19.64804982222923,77,CPP (dB)
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,CPP,19.893260818578685,77,CPP (dB)
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,CPP,18.988426524270754,73,CPP (dB)
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,CPP,18.686244791923368,77,CPP (dB)
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,CPP,20.2801761653291,76,CPP (dB)
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,CPP,19.21642898007327,76,CPP (dB)
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,CPP,18.86880507568798,77,CPP (dB)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,CPP,16.542694112319023,77,CPP (dB)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,CPP,20.307245745589643,74,CPP (dB)
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,CPP,18.95270465408485,77,CPP (dB)
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,CPP,19.106026653525102,77,CPP (dB)
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,CPP,16.779678853029115,77,CPP (dB)
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,CPP,17.88598400632278,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,CPP,18.919950150234612,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,CPP,19.37685426156407,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,CPP,21.169090093182895,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,CPP,18.62055349866872,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,CPP,19.94839983976151,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,CPP,18.951569725851748,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,CPP,19.122198710725158,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,CPP,19.12147905302028,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,CPP,22.702369185093414,79,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,CPP,20.95390041965904,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,CPP,20.23014060556299,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,CPP,18.088540579584034,76,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,CPP,21.1113341759645,74,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,CPP,21.225302742991154,80,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,CPP,17.069086363262226,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,CPP,17.103001283282214,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,CPP,19.73429832346456,78,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,CPP,19.35407115471556,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,CPP,20.146678884365027,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,CPP,15.55992788913624,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,CPP,19.64764302118831,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,CPP,16.963101765107606,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,CPP,22.56189139581896,76,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,CPP,16.352129718084374,75,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,CPP,21.83904268059729,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,CPP,24.373463970809564,76,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,CPP,19.216893139048967,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,CPP,20.70203690530937,78,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,CPP,20.37633177722693,78,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,CPP,17.874243345244555,79,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,CPP,19.0082453450981,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,CPP,21.541660741544995,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,CPP,19.125800765602744,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,CPP,20.737477939938273,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,CPP,16.658369622230268,78,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,CPP,17.808606839460037,76,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,CPP,17.40095332061866,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,CPP,19.355681064237018,78,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,CPP,16.39134176531186,73,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,CPP,22.64093080464725,74,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,CPP,19.327462717796127,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,CPP,19.016941592305407,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,CPP,21.587454600242257,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,CPP,21.623908113841857,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,CPP,19.3984776569626,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,CPP,18.75509989986229,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,CPP,18.00767283221031,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,CPP,20.01130426183945,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,CPP,15.195441096062787,75,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,CPP,19.444280505207004,77,CPP (dB)
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,CPP,21.165950111894244,76,CPP (dB)
+accent_reference,source_audio/style_reference/english200__667.wav,F3_praat,3964.794770511641,77,F3 (Hz)
+accent_reference,source_audio/style_reference/english584__2197.wav,F3_praat,3202.3462939167052,77,F3 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,F3_praat,3299.2492385465002,76,F3 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,F3_praat,3583.940978330783,77,F3 (Hz)
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,F3_praat,3365.9216298011315,76,F3 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,F3_praat,3237.0117416200733,77,F3 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,F3_praat,3909.7174371656847,63,F3 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,F3_praat,3604.3756698937696,77,F3 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,F3_praat,3460.7217628236967,76,F3 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,F3_praat,3135.4217002555506,77,F3 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,F3_praat,3470.277521849389,75,F3 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,F3_praat,3636.469372696298,77,F3 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,F3_praat,3340.486158604877,77,F3 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,F3_praat,3695.673998140327,75,F3 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,F3_praat,3295.5260589682007,72,F3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,F3_praat,3632.3017222307535,77,F3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,F3_praat,3748.0513206432656,77,F3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,F3_praat,3091.709567498021,76,F3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,F3_praat,3023.9712451178534,77,F3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,F3_praat,3366.3199451492796,76,F3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,F3_praat,3235.320184791022,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,F3_praat,3450.975481172091,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,F3_praat,3233.1052484846878,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,F3_praat,3833.6033093599394,75,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,F3_praat,3200.3874465490508,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,F3_praat,3173.4794636100332,74,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,F3_praat,3952.1784765852076,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,F3_praat,3431.8962954783588,74,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,F3_praat,2916.004547913535,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,F3_praat,3103.1877602292516,80,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,F3_praat,3068.6843084374077,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,F3_praat,3308.521202466656,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,F3_praat,3632.5014229525277,75,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,F3_praat,3704.0960285338147,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,F3_praat,3450.18042937641,80,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,F3_praat,3660.0945282696644,74,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,F3_praat,3873.9616890221814,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,F3_praat,3469.309042805882,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,F3_praat,3234.2785474189827,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,F3_praat,3216.8667881863075,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,F3_praat,3520.993139903913,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,F3_praat,3116.9204155942034,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,F3_praat,4218.877006909443,72,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,F3_praat,3418.1980671587685,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,F3_praat,3411.472928488364,74,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,F3_praat,3379.869735875952,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,F3_praat,3294.7427704657966,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,F3_praat,3316.1575941098113,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,F3_praat,3596.7013433928964,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,F3_praat,2899.387330768546,78,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,F3_praat,3320.9934041361475,79,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,F3_praat,3563.056733570339,70,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,F3_praat,2936.148083414144,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,F3_praat,3309.5515897633823,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,F3_praat,3566.4620337057595,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,F3_praat,3832.534099907842,53,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,F3_praat,3708.792749966254,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,F3_praat,3128.134308902627,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,F3_praat,3636.3070779246927,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,F3_praat,3530.396409036751,74,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,F3_praat,3709.7094051229797,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,F3_praat,4052.492680468835,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,F3_praat,3371.620023048916,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,F3_praat,3595.2813505592985,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,F3_praat,3161.8736835298896,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,F3_praat,3274.926065378817,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,F3_praat,3192.0535866910122,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,F3_praat,3364.8689259155726,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,F3_praat,3681.4607332042174,77,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,F3_praat,3635.7241219764132,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,F3_praat,3135.708295841908,76,F3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,F3_praat,3162.232738703566,77,F3 (Hz)
+accent_reference,source_audio/style_reference/english200__667.wav,F4_praat,4575.466086250733,72,F4 (Hz)
+accent_reference,source_audio/style_reference/english584__2197.wav,F4_praat,4556.991981917414,61,F4 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,F4_praat,4338.658352386621,56,F4 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,F4_praat,4597.190039112549,61,F4 (Hz)
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,F4_praat,5054.955523962894,69,F4 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,F4_praat,5004.489128395615,64,F4 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,F4_praat,5564.0263749210535,26,F4 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,F4_praat,4300.952980430843,39,F4 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,F4_praat,4440.97524678258,52,F4 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,F4_praat,4381.345139732513,73,F4 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,F4_praat,5050.965938576945,45,F4 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,F4_praat,4676.07842884628,70,F4 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,F4_praat,4420.652059978256,72,F4 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,F4_praat,4592.855254498685,57,F4 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,F4_praat,4948.231772560712,63,F4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,F4_praat,4792.235189557402,60,F4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,F4_praat,4548.861673407181,69,F4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,F4_praat,4465.203479667842,65,F4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,F4_praat,4580.812294352254,72,F4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,F4_praat,4886.2143190032675,62,F4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,F4_praat,5177.489945243418,35,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,F4_praat,4618.976550299123,60,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,F4_praat,4137.112385980433,64,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,F4_praat,4605.873600153423,53,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,F4_praat,4715.56473741864,66,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,F4_praat,5287.862964170754,49,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,F4_praat,4674.218520745263,54,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,F4_praat,5126.275025311443,66,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,F4_praat,4330.449989480731,75,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,F4_praat,4882.371061587229,78,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,F4_praat,4559.753050728622,71,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,F4_praat,4275.848218057596,68,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,F4_praat,4896.19843568483,61,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,F4_praat,4456.460481408519,68,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,F4_praat,4094.6791726254005,68,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,F4_praat,4523.518365940833,44,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,F4_praat,4568.7741936238535,43,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,F4_praat,5101.357230113926,45,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,F4_praat,4489.113641493266,61,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,F4_praat,4383.612179252124,59,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,F4_praat,4780.5017893445265,77,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,F4_praat,4465.877686096247,74,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,F4_praat,4883.21413490316,64,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,F4_praat,4619.003682612734,71,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,F4_praat,4783.039742854821,54,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,F4_praat,4872.3202201749455,70,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,F4_praat,4409.896106123454,71,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,F4_praat,5012.763614297043,59,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,F4_praat,4921.702680269459,64,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,F4_praat,4141.166878142348,72,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,F4_praat,5072.419290545238,47,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,F4_praat,4988.369649550602,58,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,F4_praat,4241.5128251953265,75,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,F4_praat,4926.781517972051,71,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,F4_praat,4233.22539262025,63,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,F4_praat,5558.013824304547,48,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,F4_praat,4428.558891860484,41,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,F4_praat,3984.625041004803,60,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,F4_praat,4716.69725100211,56,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,F4_praat,4327.669361041219,38,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,F4_praat,4808.321771968641,75,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,F4_praat,4454.663304294849,32,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,F4_praat,4336.874754955826,72,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,F4_praat,4691.39898294601,69,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,F4_praat,4022.5623764251577,72,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,F4_praat,4742.312547377199,56,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,F4_praat,4552.04243984338,76,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,F4_praat,4678.302331518257,74,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,F4_praat,4592.853616496147,64,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,F4_praat,4725.644054983447,53,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,F4_praat,3993.6198042304804,61,F4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,F4_praat,4294.755642995864,37,F4 (Hz)
+accent_reference,source_audio/style_reference/english200__667.wav,B1_praat,343.731432814182,73,B1 (Hz)
+accent_reference,source_audio/style_reference/english584__2197.wav,B1_praat,169.35051927637042,76,B1 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,B1_praat,116.0968924428744,73,B1 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,B1_praat,150.0068357720786,75,B1 (Hz)
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,B1_praat,113.91496726986486,76,B1 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,B1_praat,145.46866467807243,77,B1 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,B1_praat,129.88107204846136,77,B1 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,B1_praat,276.72331911506365,46,B1 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,B1_praat,103.38495497436993,77,B1 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,B1_praat,118.7393589488602,77,B1 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,B1_praat,162.55267661194543,64,B1 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,B1_praat,124.45546300640109,75,B1 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,B1_praat,105.35685502045534,73,B1 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,B1_praat,144.8685320281306,75,B1 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,B1_praat,132.4432601124074,77,B1 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,B1_praat,101.85193916056332,74,B1 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,B1_praat,104.52209998162425,72,B1 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,B1_praat,69.95218446193753,76,B1 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,B1_praat,65.58291572276936,77,B1 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,B1_praat,118.84392534545702,76,B1 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,B1_praat,171.74632568646643,73,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,B1_praat,100.41093638298392,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,B1_praat,122.03064693775434,73,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,B1_praat,103.15203571854072,75,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,B1_praat,98.36260282393616,73,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,B1_praat,65.41439535929487,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,B1_praat,98.5339274786409,75,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,B1_praat,86.15515836827495,75,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,B1_praat,68.64374064501898,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,B1_praat,172.41589868452965,78,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,B1_praat,142.35516599255465,74,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,B1_praat,178.11116328990244,72,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,B1_praat,109.56603924463347,74,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,B1_praat,132.7193687821115,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,B1_praat,180.236191417274,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,B1_praat,174.10445008556442,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,B1_praat,145.67705902772508,74,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,B1_praat,124.73227260674626,75,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,B1_praat,92.42964365337376,77,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,B1_praat,88.1280473372397,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,B1_praat,122.70472311780061,73,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,B1_praat,72.53754661637826,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,B1_praat,120.96572627785719,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,B1_praat,123.73391304814464,68,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,B1_praat,107.5619123849916,73,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,B1_praat,188.57530933903567,69,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,B1_praat,198.1551293530387,64,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,B1_praat,121.646185823916,71,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,B1_praat,84.75744051150713,78,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,B1_praat,73.45620926126227,78,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,B1_praat,165.03108104090734,74,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,B1_praat,94.91700832997553,74,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,B1_praat,97.48870928903673,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,B1_praat,112.27283208059524,70,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,B1_praat,196.423157531089,64,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,B1_praat,120.94440724958618,78,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,B1_praat,87.95281107876053,75,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,B1_praat,191.85903806798964,70,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,B1_praat,80.99295861758725,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,B1_praat,245.21314862561348,53,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,B1_praat,209.47115590489466,68,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,B1_praat,109.46259244452659,75,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,B1_praat,174.74466106737717,72,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,B1_praat,178.9341291727874,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,B1_praat,150.03185312201313,73,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,B1_praat,89.73821520517521,77,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,B1_praat,149.09136736308795,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,B1_praat,98.97000228435365,77,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,B1_praat,111.10032477948647,74,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,B1_praat,136.61785484008897,76,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,B1_praat,115.74153456243506,75,B1 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,B1_praat,201.70608633328746,63,B1 (Hz)
+accent_reference,source_audio/style_reference/english200__667.wav,B2_praat,287.43443353070825,74,B2 (Hz)
+accent_reference,source_audio/style_reference/english584__2197.wav,B2_praat,322.92120313440785,73,B2 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,B2_praat,421.7018836250936,66,B2 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,B2_praat,448.4861305989273,75,B2 (Hz)
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,B2_praat,560.8947149015198,72,B2 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,B2_praat,234.33098619315774,75,B2 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,B2_praat,407.110114791171,74,B2 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,B2_praat,570.6568829181828,74,B2 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,B2_praat,423.54981038446437,76,B2 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,B2_praat,274.1757080549143,75,B2 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,B2_praat,346.0089646301455,75,B2 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,B2_praat,474.44378642073383,70,B2 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,B2_praat,256.86645708538146,77,B2 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,B2_praat,495.52915009935236,74,B2 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,B2_praat,323.93110232617465,75,B2 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,B2_praat,683.6909577966037,67,B2 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,B2_praat,410.20705982224575,74,B2 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,B2_praat,629.5409456260755,71,B2 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,B2_praat,229.86892585802443,77,B2 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,B2_praat,472.3532622756524,77,B2 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,B2_praat,512.984568357962,74,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,B2_praat,545.24249460537,74,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,B2_praat,465.3357090103664,73,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,B2_praat,574.9646189072222,67,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,B2_praat,451.03588928011385,70,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,B2_praat,405.5808834463447,75,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,B2_praat,440.79008527034034,72,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,B2_praat,450.88774720830867,74,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,B2_praat,419.08374852019557,72,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,B2_praat,249.25279384713895,80,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,B2_praat,352.8776143241335,76,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,B2_praat,338.554670843906,74,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,B2_praat,421.4099456700522,69,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,B2_praat,384.5566331778972,70,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,B2_praat,365.5704480460762,80,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,B2_praat,470.6475420827333,75,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,B2_praat,523.425677495536,74,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,B2_praat,287.46967303223124,77,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,B2_praat,416.4301661626719,68,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,B2_praat,397.36556231178207,75,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,B2_praat,574.7146587052601,74,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,B2_praat,334.17755580662214,72,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,B2_praat,501.3205690478005,72,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,B2_praat,243.30805257452744,75,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,B2_praat,416.15944644376094,73,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,B2_praat,348.7501198849164,75,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,B2_praat,225.3731349627095,77,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,B2_praat,268.27809959695134,76,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,B2_praat,591.770167095246,73,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,B2_praat,318.94342891306474,76,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,B2_praat,556.4429924407108,73,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,B2_praat,475.24483513114245,65,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,B2_praat,376.76758008165154,75,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,B2_praat,331.71317765990347,76,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,B2_praat,391.54840897049,77,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,B2_praat,597.0065146283455,70,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,B2_praat,505.5955084532634,72,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,B2_praat,366.57684496681094,76,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,B2_praat,377.07924842386035,72,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,B2_praat,499.40223018398734,69,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,B2_praat,230.9880543792196,76,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,B2_praat,400.04635835190254,74,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,B2_praat,222.70551795870364,77,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,B2_praat,367.00140117845854,76,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,B2_praat,403.6673488941895,76,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,B2_praat,407.58194756268693,74,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,B2_praat,453.47564620125314,69,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,B2_praat,425.15743497672355,74,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,B2_praat,448.7397852705279,72,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,B2_praat,521.214227385615,64,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,B2_praat,181.79545220537628,76,B2 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,B2_praat,533.088257581618,72,B2 (Hz)
+accent_reference,source_audio/style_reference/english200__667.wav,B3_praat,357.95754838423187,77,B3 (Hz)
+accent_reference,source_audio/style_reference/english584__2197.wav,B3_praat,749.807096346048,72,B3 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,B3_praat,928.3218692346131,73,B3 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,B3_praat,883.2084810142217,71,B3 (Hz)
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,B3_praat,522.2849282490646,77,B3 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,B3_praat,864.4646504760267,72,B3 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,B3_praat,687.2236184249299,73,B3 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,B3_praat,444.60780126494046,77,B3 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,B3_praat,934.0240764182705,71,B3 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,B3_praat,717.9619325012725,76,B3 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,B3_praat,1051.5613367360897,75,B3 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,B3_praat,907.3577262088478,75,B3 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,B3_praat,885.8393696578362,76,B3 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,B3_praat,884.985474944263,73,B3 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,B3_praat,991.4695390173091,75,B3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,B3_praat,723.5982972811063,72,B3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,B3_praat,894.9000636036559,63,B3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,B3_praat,661.2619790270322,73,B3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,B3_praat,801.6392177882902,76,B3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,B3_praat,727.3575246917384,75,B3 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,B3_praat,703.3461104745891,76,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,B3_praat,633.1207048633536,74,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,B3_praat,718.8192629708383,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,B3_praat,922.0872171585296,65,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,B3_praat,663.9858016472663,77,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,B3_praat,877.6433381844186,73,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,B3_praat,900.8036815786171,74,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,B3_praat,564.4144829922116,73,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,B3_praat,551.736393622271,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,B3_praat,916.2242629299268,76,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,B3_praat,798.1929049585607,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,B3_praat,571.9864576203267,77,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,B3_praat,858.2452032241331,72,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,B3_praat,727.7973309296358,69,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,B3_praat,648.6233416340069,79,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,B3_praat,955.1249360670945,74,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,B3_praat,787.3986818511564,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,B3_praat,703.3147307179257,76,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,B3_praat,745.0929788178138,72,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,B3_praat,565.9202490657104,76,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,B3_praat,692.6938079976607,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,B3_praat,590.5132438753174,77,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,B3_praat,852.4550059031978,76,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,B3_praat,578.1713013960858,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,B3_praat,669.7369717246195,74,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,B3_praat,705.9445621307439,76,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,B3_praat,442.5489605958046,76,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,B3_praat,995.2049429687537,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,B3_praat,1133.705029512052,65,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,B3_praat,400.4187582588018,78,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,B3_praat,761.550306065332,79,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,B3_praat,621.7513682747585,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,B3_praat,632.9739835174643,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,B3_praat,566.9647382787706,73,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,B3_praat,543.4372759283589,76,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,B3_praat,804.4527474436674,71,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,B3_praat,635.9435318021054,72,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,B3_praat,650.9312329960188,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,B3_praat,661.6579697481893,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,B3_praat,371.4638288234711,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,B3_praat,936.372776842071,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,B3_praat,496.97092423222597,73,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,B3_praat,544.0309426900546,75,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,B3_praat,764.7534841830309,70,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,B3_praat,542.2094664444164,77,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,B3_praat,665.3912574760199,77,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,B3_praat,744.5554334257936,69,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,B3_praat,1058.0070087883628,64,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,B3_praat,904.2515886336353,73,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,B3_praat,838.6873109629041,73,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,B3_praat,631.3694821339878,76,B3 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,B3_praat,431.98982823817107,76,B3 (Hz)
+accent_reference,source_audio/style_reference/english200__667.wav,B4_praat,299.5172326629291,72,B4 (Hz)
+accent_reference,source_audio/style_reference/english584__2197.wav,B4_praat,795.1368192630111,58,B4 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,B4_praat,876.9032406738919,56,B4 (Hz)
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,B4_praat,1265.1903738781523,58,B4 (Hz)
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,B4_praat,542.0777787275113,69,B4 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,B4_praat,1233.6509101977792,60,B4 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,B4_praat,409.1214392864139,27,B4 (Hz)
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,B4_praat,1145.4679702460721,40,B4 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,B4_praat,857.2739451543439,51,B4 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,B4_praat,418.51187399256094,71,B4 (Hz)
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,B4_praat,1508.983972935869,47,B4 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,B4_praat,1046.3397901595142,68,B4 (Hz)
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,B4_praat,694.3846417016681,70,B4 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,B4_praat,569.154719721428,55,B4 (Hz)
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,B4_praat,1362.937950255886,62,B4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,B4_praat,735.7432955388659,56,B4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,B4_praat,795.3180996166703,70,B4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,B4_praat,673.492619250861,64,B4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,B4_praat,688.0156247531877,69,B4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,B4_praat,1199.9455521311634,60,B4 (Hz)
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,B4_praat,1366.1414959720696,32,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,B4_praat,1102.5421059304706,55,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,B4_praat,841.2730344247982,60,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,B4_praat,551.6164548078942,52,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,B4_praat,778.9319751030224,64,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,B4_praat,950.487708587508,54,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,B4_praat,765.7854620582604,50,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,B4_praat,623.4983999347228,67,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,B4_praat,406.7124895976805,75,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,B4_praat,807.2848314789435,78,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,B4_praat,869.513835239297,70,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,B4_praat,471.46701166166537,67,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,B4_praat,1032.4630221050347,59,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,B4_praat,660.2514108693904,65,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,B4_praat,563.6002205797478,63,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,B4_praat,1304.0863046442166,39,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,B4_praat,450.3661873365293,41,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,B4_praat,1493.73078869268,41,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,B4_praat,617.4621045000303,60,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,B4_praat,1171.7063748384458,52,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,B4_praat,875.7240309120965,75,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,B4_praat,771.3248656424164,72,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,B4_praat,728.3523686002807,54,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,B4_praat,794.1494749548132,70,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,B4_praat,1192.4707984812758,55,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,B4_praat,799.9409588186556,70,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,B4_praat,260.6528709649032,71,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,B4_praat,1179.5368667742734,55,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,B4_praat,982.3577424454676,61,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,B4_praat,994.6294930147898,69,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,B4_praat,1164.8747311288853,47,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,B4_praat,438.3715188190702,57,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,B4_praat,430.7921132357148,75,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,B4_praat,389.40966487118794,70,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,B4_praat,544.5871690562287,62,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,B4_praat,423.0343406810594,53,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,B4_praat,655.5922733691658,39,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,B4_praat,675.7637704833325,62,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,B4_praat,639.0081310423943,54,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,B4_praat,1321.3332728052837,35,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,B4_praat,923.4413791744712,71,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,B4_praat,725.438049375809,30,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,B4_praat,556.8717045664093,71,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,B4_praat,910.5001754245098,62,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,B4_praat,453.25599983688727,69,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,B4_praat,1087.7656838366204,56,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,B4_praat,457.52796799968183,75,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,B4_praat,452.3622551041102,71,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,B4_praat,369.88817277325836,63,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,B4_praat,1038.1888916274484,51,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,B4_praat,823.3018672938817,62,B4 (Hz)
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,B4_praat,783.5762020027178,48,B4 (Hz)
+accent_reference,source_audio/style_reference/english200__667.wav,Energy,2.9726628235274957,77,Energy
+accent_reference,source_audio/style_reference/english584__2197.wav,Energy,5.981365021432535,71,Energy
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,Energy,5.00631883951572,72,Energy
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,Energy,4.19296490520824,76,Energy
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,Energy,10.512358561869727,75,Energy
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,Energy,8.435151594220004,77,Energy
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,Energy,12.217904432859708,70,Energy
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,Energy,2.4877421744239014,77,Energy
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,Energy,4.298010404625487,77,Energy
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,Energy,3.922973520171558,76,Energy
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,Energy,3.624606803774717,72,Energy
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,Energy,3.1469850969704973,76,Energy
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,Energy,3.767608438493925,77,Energy
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,Energy,3.377057101213355,77,Energy
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,Energy,4.514413085917773,65,Energy
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,Energy,12.556418611344393,75,Energy
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,Energy,14.302710074630498,76,Energy
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,Energy,13.845999001489895,77,Energy
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,Energy,7.7507080178938645,77,Energy
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,Energy,17.36384902310019,72,Energy
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,Energy,20.898482295664024,57,Energy
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,Energy,10.259521187935665,71,Energy
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,Energy,8.459609378970036,75,Energy
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,Energy,8.43401470109885,76,Energy
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,Energy,10.384475628624674,77,Energy
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,Energy,5.637324052450421,74,Energy
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,Energy,2.7238009499724076,77,Energy
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,Energy,6.434012309169177,77,Energy
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,Energy,4.532032847882466,77,Energy
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,Energy,22.314302272696683,39,Energy
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,Energy,22.87681873818023,42,Energy
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,Energy,5.181620872071691,76,Energy
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,Energy,8.519568672438814,75,Energy
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,Energy,9.224555606646701,72,Energy
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,Energy,12.329733578588653,79,Energy
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,Energy,11.597036225075318,75,Energy
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,Energy,7.12384341177705,76,Energy
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,Energy,1.770494818231307,78,Energy
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,Energy,8.551685732669661,76,Energy
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,Energy,9.645440663240237,76,Energy
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,Energy,3.8143838023872654,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,Energy,5.030180537463342,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,Energy,14.460647103666458,75,Energy
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,Energy,5.128534109546928,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,Energy,7.002533205021444,73,Energy
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,Energy,1.7150215126267967,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,Energy,4.67524160370731,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,Energy,5.657029196256166,76,Energy
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,Energy,12.808947348049267,74,Energy
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,Energy,9.638565587657599,76,Energy
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,Energy,16.169778695603696,67,Energy
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,Energy,7.304085692745507,72,Energy
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,Energy,12.137344051522987,71,Energy
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,Energy,5.175078200166828,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,Energy,11.23360170011009,74,Energy
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,Energy,6.016054406304044,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,Energy,9.5650852969767,66,Energy
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,Energy,8.509702270369202,76,Energy
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,Energy,7.99241814330796,76,Energy
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,Energy,1.8211983889035777,75,Energy
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,Energy,2.961680080812796,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,Energy,9.321680074128784,76,Energy
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,Energy,4.046058057082617,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,Energy,2.800913079851619,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,Energy,5.641519959433514,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,Energy,9.157187207824702,76,Energy
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,Energy,5.044482721407867,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,Energy,5.617697161223546,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,Energy,8.870969820343324,74,Energy
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,Energy,6.76970788313686,77,Energy
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,Energy,9.7524412933477,76,Energy
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,Energy,14.165579381907522,60,Energy
+accent_reference,source_audio/style_reference/english200__667.wav,shr,0.1083790963883865,77,SHR
+accent_reference,source_audio/style_reference/english584__2197.wav,shr,0.3420018085368755,75,SHR
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,shr,0.07340515646098571,74,SHR
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,shr,0.04556384173745511,76,SHR
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,shr,0.1810502377434235,73,SHR
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,shr,0.15459573074276117,74,SHR
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,shr,0.024596627969906235,77,SHR
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,shr,0.19392635678789252,74,SHR
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,shr,0.14199911126937237,76,SHR
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,shr,0.20506582565196596,75,SHR
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,shr,0.2992825874035921,75,SHR
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,shr,0.1091888137569178,75,SHR
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,shr,0.3022767505807955,72,SHR
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,shr,0.11960033761079183,77,SHR
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,shr,0.14551570951740822,76,SHR
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,shr,0.16047609382084144,76,SHR
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,shr,0.10096488872732955,77,SHR
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,shr,0.24584430774365953,73,SHR
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,shr,0.28362029822326995,74,SHR
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,shr,0.24195983586278205,77,SHR
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,shr,0.025018133749816266,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,shr,0.22019007333610638,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,shr,0.16709991525337173,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,shr,0.15766543829047525,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,shr,0.15074903279192212,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,shr,0.2671197777987008,76,SHR
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,shr,0.11924092898044578,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,shr,0.29241126846794874,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,shr,0.3411340131903055,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,shr,0.33721116265297757,78,SHR
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,shr,0.44959596109985694,76,SHR
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,shr,0.27994281936078674,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,shr,0.187589689825432,76,SHR
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,shr,0.17159598839123275,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,shr,0.06016587143918282,80,SHR
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,shr,0.05568305164100428,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,shr,0.12316309902880361,77,SHR
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,shr,0.2108135197602406,78,SHR
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,shr,0.26215674360055546,76,SHR
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,shr,0.255940995783378,76,SHR
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,shr,0.14675345335421625,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,shr,0.3177858549438917,76,SHR
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,shr,0.2640704801823386,76,SHR
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,shr,0.14524010774511578,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,shr,0.28501603060778435,75,SHR
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,shr,0.3219398181984766,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,shr,0.3207591499789657,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,shr,0.22673092630069047,76,SHR
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,shr,0.3879379420873501,76,SHR
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,shr,0.22290087640932918,78,SHR
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,shr,0.05290193759345372,79,SHR
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,shr,0.049035742566411564,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,shr,0.2680302826053994,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,shr,0.11347108839761365,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,shr,0.12040544667233459,76,SHR
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,shr,0.012737248001224971,78,SHR
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,shr,0.28442494706424243,76,SHR
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,shr,0.273816876555274,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,shr,0.23899161796003002,78,SHR
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,shr,0.22317530165383218,75,SHR
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,shr,0.22432111526678136,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,shr,0.18324340978800457,76,SHR
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,shr,0.2537902796005444,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,shr,0.25190347962174714,76,SHR
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,shr,0.22897189579779925,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,shr,0.22465851519258756,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,shr,0.07991819260192985,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,shr,0.22803995357020485,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,shr,0.22472300699172862,76,SHR
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,shr,0.13758923760708122,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,shr,0.33020825239453555,77,SHR
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,shr,0.37583949385226595,77,SHR
+accent_reference,source_audio/style_reference/english200__667.wav,SoE,0.041151691921890485,77,SoE
+accent_reference,source_audio/style_reference/english584__2197.wav,SoE,0.02999199786495979,75,SoE
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,SoE,0.03186508428174046,76,SoE
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,SoE,0.04488025150936765,76,SoE
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,SoE,0.034319098503173516,76,SoE
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,SoE,0.03954547674416816,76,SoE
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,SoE,0.01578930101801641,76,SoE
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,SoE,0.0165450270906627,76,SoE
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,SoE,0.043459893665020316,77,SoE
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,SoE,0.030875003210762947,76,SoE
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,SoE,0.023782501206893087,76,SoE
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,SoE,0.04086366133931609,76,SoE
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,SoE,0.03300392304184324,77,SoE
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,SoE,0.03847717081009855,77,SoE
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,SoE,0.03840287906856086,73,SoE
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,SoE,0.047929612289088645,76,SoE
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,SoE,0.04654254630495318,74,SoE
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,SoE,0.037785500288183976,77,SoE
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,SoE,0.03980226939519775,77,SoE
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,SoE,0.015903923375789258,76,SoE
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,SoE,0.018317073527976676,76,SoE
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,SoE,0.021831969364101422,76,SoE
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,SoE,0.032956034255946405,75,SoE
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,SoE,0.049384268496665544,69,SoE
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,SoE,0.04298601893236794,75,SoE
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,SoE,0.015824565637674204,77,SoE
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,SoE,0.03589192992116183,69,SoE
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,SoE,0.04068633199647713,71,SoE
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,SoE,0.023049200137489633,76,SoE
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,SoE,0.027658448219136288,81,SoE
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,SoE,0.02726367104025897,77,SoE
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,SoE,0.027656177029000032,77,SoE
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,SoE,0.04871412305843454,63,SoE
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,SoE,0.039517352711089596,74,SoE
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,SoE,0.03794203036597984,77,SoE
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,SoE,0.04143301313761202,72,SoE
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,SoE,0.03476267191209492,73,SoE
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,SoE,0.01664399029689027,78,SoE
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,SoE,0.030793392086760393,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,SoE,0.02028401562789942,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,SoE,0.018183301957025333,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,SoE,0.03353107276920795,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,SoE,0.03282035865292891,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,SoE,0.03783685696299048,75,SoE
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,SoE,0.018546364660406305,75,SoE
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,SoE,0.04099265902395075,74,SoE
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,SoE,0.031091405937570298,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,SoE,0.03487414075564654,76,SoE
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,SoE,0.01529850071517004,78,SoE
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,SoE,0.02675362984102654,78,SoE
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,SoE,0.02333713459993316,79,SoE
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,SoE,0.030446186476711316,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,SoE,0.03148303400941207,76,SoE
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,SoE,0.030405874424698307,76,SoE
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,SoE,0.02760899101057203,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,SoE,0.02394479745766865,78,SoE
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,SoE,0.03366252024310754,74,SoE
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,SoE,0.008647728543649065,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,SoE,0.022353851119516332,78,SoE
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,SoE,0.020708266452917005,75,SoE
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,SoE,0.043532704717157915,74,SoE
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,SoE,0.0449399252364001,73,SoE
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,SoE,0.04229413902660317,75,SoE
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,SoE,0.014626079841929554,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,SoE,0.03259762765304026,76,SoE
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,SoE,0.03318363625849765,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,SoE,0.038461826489168946,74,SoE
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,SoE,0.022987153899393525,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,SoE,0.03420896548331804,76,SoE
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,SoE,0.02855292850859586,76,SoE
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,SoE,0.03321715031407066,77,SoE
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,SoE,0.0326152601811469,76,SoE
+accent_reference,source_audio/style_reference/english200__667.wav,HNR05,26.560245239851632,76,HNR 0–500 Hz (dB)
+accent_reference,source_audio/style_reference/english584__2197.wav,HNR05,19.22688832540238,77,HNR 0–500 Hz (dB)
+both,source_audio/openvoice_output/timbre-gujarati11__2301__source-english584__2197__openvoice.wav,HNR05,20.294361257553266,74,HNR 0–500 Hz (dB)
+both,source_audio/openvoice_output/timbre-gujarati7__1504__source-english200__667__openvoice.wav,HNR05,27.079425680977284,77,HNR 0–500 Hz (dB)
+both,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,HNR05,20.97645096859832,77,HNR 0–500 Hz (dB)
+both,source_audio/seed_vc_output/timbre-hindi19__2206__source-english584__2197__seed_vc.wav,HNR05,19.53445125527434,77,HNR 0–500 Hz (dB)
+both,source_audio/seed_vc_output/timbre-hindi26__2354__source-english584__2197__seed_vc.wav,HNR05,12.215123804001987,76,HNR 0–500 Hz (dB)
+both,source_audio/seed_vc_output/timbre-hindi2__587__source-english584__2197__seed_vc.wav,HNR05,27.433705478126672,71,HNR 0–500 Hz (dB)
+neither,source_audio/openvoice_output/timbre-gujarati13__2409__source-english200__667__openvoice.wav,HNR05,26.681912557956217,76,HNR 0–500 Hz (dB)
+neither,source_audio/openvoice_output/timbre-gujarati17__2824__source-english200__667__openvoice.wav,HNR05,21.317641793183785,76,HNR 0–500 Hz (dB)
+neither,source_audio/openvoice_output/timbre-gujarati9__2041__source-english584__2197__openvoice.wav,HNR05,21.201718214517644,77,HNR 0–500 Hz (dB)
+neither,source_audio/openvoice_output/timbre-hindi12__1440__source-english200__667__openvoice.wav,HNR05,25.381911143403187,77,HNR 0–500 Hz (dB)
+neither,source_audio/openvoice_output/timbre-hindi13__1633__source-english200__667__openvoice.wav,HNR05,26.31676809604274,76,HNR 0–500 Hz (dB)
+timbre_only,source_audio/openvoice_output/timbre-gujarati8__1678__source-english200__667__openvoice.wav,HNR05,26.94032536325315,77,HNR 0–500 Hz (dB)
+timbre_only,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,HNR05,18.92491249810358,76,HNR 0–500 Hz (dB)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati4__610__source-english200__667__seed_vc.wav,HNR05,20.115015451605796,77,HNR 0–500 Hz (dB)
+timbre_only,source_audio/seed_vc_output/timbre-gujarati5__1016__source-english200__667__seed_vc.wav,HNR05,25.204930407384914,77,HNR 0–500 Hz (dB)
+timbre_only,source_audio/seed_vc_output/timbre-hindi10__1202__source-english200__667__seed_vc.wav,HNR05,20.747051716806336,77,HNR 0–500 Hz (dB)
+timbre_only,source_audio/seed_vc_output/timbre-hindi13__1633__source-english200__667__seed_vc.wav,HNR05,24.78532449344443,77,HNR 0–500 Hz (dB)
+timbre_only,source_audio/seed_vc_output/timbre-hindi16__1966__source-english584__2197__seed_vc.wav,HNR05,8.548641701226394,77,HNR 0–500 Hz (dB)
+timbre_only,source_audio/seed_vc_output/timbre-hindi21__2236__source-english584__2197__seed_vc.wav,HNR05,13.561997330349863,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati10__2292.wav,HNR05,15.377105540492026,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati11__2301.wav,HNR05,16.69482427822855,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati12__2357.wav,HNR05,25.71681019240847,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati13__2409.wav,HNR05,22.796433985091262,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati14__2416.wav,HNR05,23.42065926897442,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati15__2498.wav,HNR05,29.496007697899344,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati16__2558.wav,HNR05,21.95263049929301,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati17__2824.wav,HNR05,20.180791451728165,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati1__198.wav,HNR05,16.569096376553635,81,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati2__199.wav,HNR05,12.247665904815838,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati3__200.wav,HNR05,30.926216934822794,75,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati4__610.wav,HNR05,22.722189972684475,76,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati5__1016.wav,HNR05,24.82183499732618,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati6__1143.wav,HNR05,24.460884813905743,80,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati7__1504.wav,HNR05,22.436488037579284,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati8__1678.wav,HNR05,20.904314487451668,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/gujarati9__2041.wav,HNR05,25.634231773497895,78,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi10__1202.wav,HNR05,21.3162214451353,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi11__1437.wav,HNR05,15.727818239789208,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi12__1440.wav,HNR05,16.67035261234456,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi13__1633.wav,HNR05,30.39700556060291,73,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi14__1697.wav,HNR05,10.186381273165786,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi15__1794.wav,HNR05,38.40558434975048,61,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi16__1966.wav,HNR05,10.166922263793706,74,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi17__1988.wav,HNR05,36.204699780314286,70,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi18__2125.wav,HNR05,41.06522531156677,61,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi19__2206.wav,HNR05,17.433880112779494,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi1__207.wav,HNR05,13.202594655924303,78,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi20__2209.wav,HNR05,19.322487202781293,78,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi21__2236.wav,HNR05,10.987982580821887,79,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi22__2242.wav,HNR05,18.104267354015985,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi23__2303.wav,HNR05,19.212761060515003,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi24__2352.wav,HNR05,32.16364562385455,76,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi25__2353.wav,HNR05,20.888331730794157,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi26__2354.wav,HNR05,13.727900406145368,78,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi27__2356.wav,HNR05,14.7015331043659,76,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi28__2366.wav,HNR05,3.5735902425068047,69,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi29__2459.wav,HNR05,23.11505814415893,78,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi2__587.wav,HNR05,28.469776734902055,74,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi30__2478.wav,HNR05,34.9949436554604,76,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi31__2609.wav,HNR05,23.290561727018673,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi32__2703.wav,HNR05,25.178718102630015,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi33__2764.wav,HNR05,31.58805082911983,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi34__2937.wav,HNR05,19.5465725110383,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi3__593.wav,HNR05,19.173658243345315,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi4__765.wav,HNR05,26.69117153132211,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi5__845.wav,HNR05,17.344588559684325,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi6__866.wav,HNR05,22.134726578209484,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi7__867.wav,HNR05,12.889824281127268,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi8__910.wav,HNR05,23.32424018377861,77,HNR 0–500 Hz (dB)
+timbre_reference,source_audio/timbre_reference/hindi9__1017.wav,HNR05,13.901978754467962,76,HNR 0–500 Hz (dB)

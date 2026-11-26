@@ -16,3 +16,7 @@ source_textgrids_cleaned/
 output/*/textgrids/
 output/_tmp_seedvc/
 processed/
+
+# Acoustic analysis intermediates -- regenerate with acoustic_analysis/src/analyze.py
+acoustic_analysis/data/
+acoustic_analysis/results/vspy_features.csv
