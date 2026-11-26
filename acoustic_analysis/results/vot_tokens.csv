@@ -35,6 +35,10 @@ openvoice,source_audio/openvoice_output/timbre-hindi19__2206__source-english584_
 openvoice,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,peas,P,7000.0,37.376073613708094
 openvoice,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,toy,T,15770.0,66.10843256396137
 openvoice,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,kids,K,16570.0,83.14869725041518
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,call,K,690.0,57.39734421369913
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,peas,P,5540.0,31.397165658723303
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,toy,T,11750.0,51.723502533073784
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,kids,K,12540.0,57.84704901406634
 seedvc,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,call,K,700.0,83.06432335933256
 seedvc,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,peas,P,5550.0,37.82639154873291
 seedvc,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,toy,T,11760.0,63.389025857409464

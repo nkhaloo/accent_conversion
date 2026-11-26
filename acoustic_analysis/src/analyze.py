@@ -34,9 +34,17 @@ RECORDING_GROUPS = {
     "seed_vc_output": "seedvc",
 }
 REFERENCE_GROUPS = ["timbre_reference", "accent_reference"]
-# Perceptual groups of converted outputs compared in the acoustic analysis, keyed
-# by their classification in perceptual_voice_matches. The groups are exclusive.
-PERCEPTUAL_GROUPS = {"both": "Both", "timbre_only": "Voice only", "neither": "Neither"}
+# The acoustic groups pool the four perceptual classifications by timbre match.
+TRANSFER_GROUPS = {
+    "voice_transfer": "Voice transfer",
+    "no_voice_transfer": "No voice transfer",
+}
+CLASSIFICATION_GROUPS = {
+    "both": "voice_transfer",
+    "timbre_only": "voice_transfer",
+    "neither": "no_voice_transfer",
+    "accent_only": "no_voice_transfer",
+}
 
 
 def relative(path):
@@ -227,18 +235,18 @@ args <- commandArgs(trailingOnly = TRUE)
 d <- read.csv(args[1], fileEncoding = "UTF-8")
 d$vowel <- factor(d$vowel, levels = c("i", "u", "æ", "ɑ"))
 palette <- c(timbre_reference = "#0072B2", accent_reference = "#D55E00",
-             both = "#009E73", timbre_only = "#8A4F9E", neither = "#555555")
+             voice_transfer = "#009E73", no_voice_transfer = "#555555")
 
-p <- ggplot(d, aes(time_percent, mean_hz, color = group)) +
+p <- ggplot(d, aes(time_percent, mean_z, color = group)) +
   geom_smooth(method = "loess", formula = y ~ x, span = 0.35,
               se = FALSE, n = 201, linewidth = 0.85) +
   facet_grid(formant ~ vowel, scales = "free_y",
              axes = "all", axis.labels = "all") +
   scale_color_manual(values = palette, breaks = names(palette),
                      labels = c("Timbre reference", "Accent reference",
-                                "Both", "Voice only", "Neither")) +
+                                "Voice transfer", "No voice transfer")) +
   scale_x_continuous(breaks = seq(10, 90, 20)) +
-  labs(x = "Normalized vowel duration (%)", y = "Frequency (Hz)", color = NULL) +
+  labs(x = "Normalized vowel duration (%)", y = "Formant z-score (within gender)", color = NULL) +
   theme_bw(base_size = 11) +
   theme(legend.position = "bottom", strip.background = element_blank(),
         strip.text = element_text(face = "bold"),
@@ -286,30 +294,56 @@ def normalized_formants(frame_times, values, start, end):
     return result
 
 
-def perceptual_membership(tokens):
-    """Return one boolean column per perceptual group for each token's recording."""
+def transfer_groups(tokens):
+    """Use perceptual classifications for converted recordings and retain references."""
     classes = perceptual_voice_matches().set_index("output_file")["classification"]
     names = tokens["audio"].map(lambda audio: Path(audio).name)
-    recording_class = names.map(classes)
-    return pd.DataFrame({group: recording_class.eq(group) for group in PERCEPTUAL_GROUPS},
-                        index=tokens.index)
+    groups = names.map(classes).map(CLASSIFICATION_GROUPS)
+    return groups.mask(tokens["group"].isin(REFERENCE_GROUPS), tokens["group"])
 
 
 def perceptual_recordings(tokens):
-    """Keep reference recordings and outputs that belong to any perceptual group."""
-    member = perceptual_membership(tokens).any(axis=1)
-    return tokens.loc[tokens["group"].isin(REFERENCE_GROUPS) | member]
+    """Keep reference recordings and outputs classified by the listening experiments."""
+    return tokens.loc[transfer_groups(tokens).notna()]
 
 
-def expand_perceptual_groups(tokens):
-    """Relabel output tokens with their perceptual group and drop other outputs.
+def assign_transfer_groups(tokens):
+    groups = transfer_groups(tokens)
+    return tokens.assign(group=groups).loc[groups.notna()]
 
-    Reference tokens are kept as they are, and the original index is preserved.
-    """
-    membership = perceptual_membership(tokens)
-    parts = [tokens.loc[tokens["group"].isin(REFERENCE_GROUPS)]]
-    parts += [tokens.loc[membership[group]].assign(group=group) for group in PERCEPTUAL_GROUPS]
-    return pd.concat(parts)
+
+def recording_genders(audio):
+    metadata = pd.concat([
+        pd.read_csv(ROOT / "source_metadata" / name, usecols=["mp3_file", "age_sex"])
+        for name in ("accent_archive_metadata.csv", "english_source_speakers.csv")
+    ])
+    speakers = metadata["mp3_file"].map(lambda path: Path(path).stem)
+    genders = metadata["age_sex"].str.rsplit(",", n=1).str[-1].str.strip().str.lower()
+    # Use the voice reference for converted recordings. Both references have
+    # the same recorded gender in the experiment.
+    ids = audio.map(lambda path: Path(path).stem.removeprefix("timbre-").split("__source-")[0])
+    assigned = ids.map(dict(zip(speakers, genders)))
+    if not assigned.isin(["female", "male"]).all():
+        raise ValueError(f"Missing gender metadata for {sorted(ids[~assigned.isin(['female', 'male'])].unique())}")
+    return assigned
+
+
+def gender_z_parameters(values, genders):
+    grouped = values.groupby(genders)
+    centers = grouped.mean()
+    scales = grouped.std()
+    if not np.isfinite(scales.to_numpy()).all() or scales.le(0).any().any():
+        raise ValueError("Each gender needs a positive standard deviation for every acoustic feature")
+    return centers, scales
+
+
+def gender_z_scores(values, genders, strata=None):
+    keys = genders if strata is None else [genders, strata]
+    grouped = values.groupby(keys)
+    scales = grouped.transform("std")
+    if (values.notna() & (~np.isfinite(scales) | scales.le(0))).any().any():
+        raise ValueError("Each gender needs a positive standard deviation for every acoustic feature")
+    return (values - grouped.transform("mean")) / scales
 
 
 def summarize_trajectories(tokens, contours):
@@ -317,11 +351,11 @@ def summarize_trajectories(tokens, contours):
     curves = pd.concat([
         pd.DataFrame(contours[index], columns=["F1", "F2"])
         .assign(time_percent=NORMALIZED_TIME, group=row.group, vowel=row.vowel)
-        .melt(id_vars=["group", "vowel", "time_percent"], var_name="formant", value_name="hz")
+        .melt(id_vars=["group", "vowel", "time_percent"], var_name="formant", value_name="z")
         for index, row in tokens.iterrows()
     ], ignore_index=True)
     return curves.groupby(keys, as_index=False).agg(
-        mean_hz=("hz", "mean"), n_tokens=("hz", "count")
+        mean_z=("z", "mean"), n_tokens=("z", "count")
     )
 
 
@@ -389,20 +423,35 @@ def analyze_vowels(jobs, workers):
     tokens = pd.DataFrame(rows)
     if tokens.empty or set(tokens["group"]) != set(RECORDING_GROUPS.values()):
         raise ValueError("Vowel measurements are required for all four recording groups")
-    means = tokens.groupby(["group", "vowel"], as_index=False).agg(
-        F1=("F1", "mean"), F2=("F2", "mean"), n_tokens=("F1", "size")
+    tokens = perceptual_recordings(tokens).copy()
+    tokens["gender"] = recording_genders(tokens["audio"])
+    formants = ["F1", "F2"]
+    centers, scales = gender_z_parameters(tokens[formants], tokens["gender"])
+    kept = screen_edge_vowels(tokens)
+    normalized = assign_transfer_groups(tokens)
+    normalized[["F1_z", "F2_z"]] = (
+        (normalized[formants] - centers.loc[normalized["gender"]].to_numpy())
+        / scales.loc[normalized["gender"]].to_numpy()
     )
     results = ANALYSIS / "results"
     results.mkdir(parents=True, exist_ok=True)
-    token_file = results / "vowel_tokens.csv"
-    mean_file = results / "vowel_means.csv"
-    tokens.to_csv(token_file, index=False)
-    means.to_csv(mean_file, index=False)
-    kept = summarize_edge_vowels(tokens)
-    save_vowel_trajectories(summarize_trajectories(expand_perceptual_groups(kept), contours))
+    for frame, token_file, mean_file in (
+        (normalized, "vowel_tokens.csv", "vowel_means.csv"),
+        (normalized.loc[kept.index], "edge_vowel_tokens.csv", "edge_vowel_means.csv"),
+    ):
+        means = frame.groupby(["group", "vowel"], as_index=False).agg(
+            F1_z=("F1_z", "mean"), F2_z=("F2_z", "mean"), n_tokens=("F1_z", "size")
+        )
+        frame.to_csv(results / token_file, index=False)
+        means.to_csv(results / mean_file, index=False)
+    save_formant_voice_deltas(normalized)
+    # Use the same gender-level parameters throughout the trajectory.
+    for index, gender in kept["gender"].items():
+        contours[index] = (contours[index] - centers.loc[gender].to_numpy()) / scales.loc[gender].to_numpy()
+    save_vowel_trajectories(summarize_trajectories(assign_transfer_groups(kept), contours))
 
 
-def summarize_edge_vowels(tokens):
+def screen_edge_vowels(tokens):
     edge = tokens.loc[tokens["vowel"].isin(EDGE_VOWELS)].copy()
     formants = ["F1", "F2"]
     group_keys = [edge["group"], edge["vowel"]]
@@ -411,46 +460,42 @@ def summarize_edge_vowels(tokens):
     mae = errors.groupby(group_keys).transform("mean")
     thresholds = edge["group"].map({"accent_reference": 2}).fillna(3)
     kept = edge.loc[~errors.gt(mae.mul(thresholds, axis=0)).any(axis=1)]
-    means = kept.groupby(["group", "vowel"], as_index=False).agg(
-        F1=("F1", "mean"), F2=("F2", "mean"), n_tokens=("F1", "size")
-    )
-
-    results = ANALYSIS / "results"
-    token_file = results / "edge_vowel_tokens.csv"
-    mean_file = results / "edge_vowel_means.csv"
-    kept.to_csv(token_file, index=False)
-    means.to_csv(mean_file, index=False)
     print(f"Saved {len(kept):,} edge-vowel tokens after removing "
           f"{len(edge) - len(kept):,} of {len(edge):,} tokens with MAE (k=2 for accent reference, k=3 otherwise)", flush=True)
     return kept
 
 
 VOWEL_FEATURES = {
-    "CPP": "CPP (dB)",
-    "F3_praat": "F3 (Hz)",
-    "F4_praat": "F4 (Hz)",
-    "B1_praat": "B1 (Hz)",
-    "B2_praat": "B2 (Hz)",
-    "B3_praat": "B3 (Hz)",
-    "B4_praat": "B4 (Hz)",
+    "CPP": "CPP",
+    "F3_praat": "F3",
+    "F4_praat": "F4",
+    "B1_praat": "B1",
+    "B2_praat": "B2",
+    "B3_praat": "B3",
+    "B4_praat": "B4",
     "Energy": "Energy",
     "shr": "SHR",
     "SoE": "SoE",
-    "HNR05": "HNR 0–500 Hz (dB)",
+    "HNR05": "HNR 0–500 Hz",
 }
 # VSPY's exported names already use the formant-corrected harmonics.
 TILT_FEATURES = {
-    "H1H2": "H1* − H2* (dB)",
-    "H2H4": "H2* − H4* (dB)",
-    "H2KH5K": "H2k* − H5k (dB)",
+    "H1H2": "H1* − H2*",
+    "H2H4": "H2* − H4*",
+    "H2KH5K": "H2k* − H5k",
 }
 FRICATIVE_FEATURES = {
-    "spectral_cog": "Center of gravity (Hz)",
-    "spectral_sdev": "Spectral SD (Hz)",
+    "spectral_cog": "Center of gravity",
+    "spectral_sdev": "Spectral SD",
     "spectral_skew": "Spectral skewness",
     "spectral_kurt": "Spectral excess kurtosis",
 }
-FRICATIVE_PHONES = {"F", "V", "TH", "DH", "S", "Z", "SH", "ZH", "HH"}
+FRICATIVE_SYMBOLS = {
+    "F": "f", "V": "v", "TH": "θ", "DH": "ð",
+    "S": "s", "Z": "z", "SH": "ʃ", "ZH": "ʒ", "HH": "h",
+}
+FRICATIVE_PHONES = set(FRICATIVE_SYMBOLS)
+VOICED_FRICATIVES = {"V", "DH", "Z", "ZH"}
 
 ALL_VOWEL_PHONES = {phone.rstrip("012") for phone in VOWELS} | {
     "AW", "AY", "EY", "OW", "OY", "ER", "AXR", "IX",
@@ -467,31 +512,45 @@ suppressPackageStartupMessages(library(ggplot2))
 args <- commandArgs(trailingOnly = TRUE)
 d <- read.csv(args[1], fileEncoding = "UTF-8")
 d$feature_label <- factor(d$feature_label, levels = unique(d$feature_label))
-palette <- c(voice_reference = "#0072B2", accent_reference = "#D55E00")
-d$group <- factor(d$group, levels = c("both", "timbre_only", "neither"),
-                  labels = c("Both", "Voice only", "Neither"))
-d$reference <- factor(d$reference, levels = names(palette))
+palette <- c("Voice transfer" = "#009E73", "No voice transfer" = "#555555")
+d$group <- factor(d$group, levels = c("voice_transfer", "no_voice_transfer"),
+                  labels = c("Voice transfer", "No voice transfer"))
 n_features <- nlevels(d$feature_label)
 four <- n_features == 4
-p <- ggplot(d, aes(group, absolute_delta, color = reference, fill = reference)) +
+by_sound <- length(args) == 4L
+if (by_sound) {
+  sounds <- read.csv(args[4], fileEncoding = "UTF-8")
+  index <- match(d$phone, sounds$phone)
+  d$sound <- factor(sounds$sound[index], levels = sounds$sound)
+  d$voicing <- factor(sounds$voicing[index], levels = c("Voiced", "Voiceless"))
+}
+p <- ggplot(d, aes(group, absolute_delta, color = group, fill = group)) +
   geom_hline(yintercept = 0, linetype = "dashed", linewidth = 0.4, color = "grey45") +
-  geom_boxplot(position = position_dodge(0.78), width = 0.65, alpha = 0.15,
+  geom_boxplot(width = 0.5, alpha = 0.15,
                linewidth = 0.6, outlier.shape = NA) +
-  geom_point(position = position_jitterdodge(jitter.width = 0.12, jitter.height = 0,
-                                             dodge.width = 0.78, seed = 17),
+  geom_point(position = position_jitter(width = 0.10, height = 0, seed = 17),
              size = 1.45, alpha = 0.65, show.legend = FALSE) +
-  facet_wrap(vars(feature_label), ncol = if (four) 2 else min(3, n_features), scales = "free_y", axes = "all") +
-  scale_color_manual(values = palette, breaks = names(palette),
-                     labels = c("Voice reference", "Accent reference")) +
+  scale_color_manual(values = palette, guide = "none") +
   scale_fill_manual(values = palette, guide = "none") +
-  labs(x = "Perceptual group", y = args[3], color = NULL) +
+  labs(x = "Perceptual group", y = args[3]) +
   theme_bw(base_size = 11) +
   theme(legend.position = "bottom", panel.grid.major.x = element_blank(),
         panel.grid.minor = element_blank(), strip.background = element_blank(),
         strip.text = element_text(face = "bold", size = 12))
-ggsave(args[2], p, width = if (n_features == 1) 4.8 else 10.5,
-       height = if (four) 6.5 else if (n_features <= 3) 3.8 else 9.5,
-       dpi = 300, bg = "white")
+if (by_sound) {
+  p <- p + facet_grid(voicing + sound ~ feature_label, switch = "y") +
+    theme(strip.placement = "outside", strip.background = element_rect(fill = "grey94"),
+          strip.text.y.left = element_text(angle = 0),
+          panel.spacing.y = grid::unit(0.4, "lines"))
+  ggsave(args[2], p, width = 14, height = 2 + 1.35 * nlevels(droplevels(d$sound)),
+         dpi = 300, bg = "white")
+} else {
+  p <- p + facet_wrap(vars(feature_label), ncol = if (four) 2 else min(3, n_features),
+                      scales = "free_y", axes = "all")
+  ggsave(args[2], p, width = if (n_features == 1) 4.8 else 10.5,
+         height = if (four) 6.5 else if (n_features <= 3) 3.8 else 9.5,
+         dpi = 300, bg = "white")
+}
 """
 
 
@@ -695,7 +754,7 @@ def fricative_alignment_jobs(jobs, workers, mfa_bin, dictionary, acoustic_model)
 
 def perceptual_analysis_jobs(jobs):
     voices = perceptual_voice_matches()
-    names = set(voices.loc[voices["classification"].isin(list(PERCEPTUAL_GROUPS)), "output_file"])
+    names = set(voices.loc[voices["classification"].isin(CLASSIFICATION_GROUPS), "output_file"])
     return [
         job for job in jobs
         if recording_group(relative(job[0])) in REFERENCE_GROUPS
@@ -732,19 +791,15 @@ def summarize_segment_features(rows, segment):
     # before relabelling outputs with their perceptual group.
     tokens = perceptual_recordings(pd.DataFrame(rows)).reset_index(drop=True)
     outliers = phone_feature_outliers(tokens, features)
-    screened = expand_perceptual_groups(
-        tokens[["group", "audio"]].join(tokens[features].mask(outliers))
-    ).reset_index(drop=True)
-    by_recording = screened.groupby(["group", "audio"])[features]
-    means = by_recording.mean().stack().rename("mean_value")
-    counts = by_recording.count().stack().rename("n_tokens")
-    summary = pd.concat([means, counts], axis=1, join="inner").rename_axis(
-        ["group", "audio", "feature"]
-    ).reset_index()
-    summary["feature_label"] = summary["feature"].map(labels)
-    summary["feature"] = pd.Categorical(summary["feature"], categories=features, ordered=True)
-    summary = summary.sort_values(["feature", "group", "audio"])
-    expected_groups = len(REFERENCE_GROUPS) + len(PERCEPTUAL_GROUPS)
+    if segment == "fricative":
+        analyze_fricatives_by_sound(tokens, outliers)
+        return
+    screened = tokens[["group", "audio", "phone"]].join(tokens[features].mask(outliers))
+    genders = recording_genders(screened["audio"])
+    screened[features] = gender_z_scores(screened[features], genders)
+    screened = assign_transfer_groups(screened).reset_index(drop=True)
+    summary = recording_feature_means(screened, labels, ["group", "audio"])
+    expected_groups = len(REFERENCE_GROUPS) + len(TRANSFER_GROUPS)
     if len(summary.groupby(["feature", "group"], observed=True)) != expected_groups * len(features):
         raise ValueError("Each feature needs data from both references and both perceptual groups")
     table = ANALYSIS / "results" / f"{segment}_feature_recording_means.csv"
@@ -756,42 +811,99 @@ def summarize_segment_features(rows, segment):
           flush=True)
 
 
+def recording_feature_means(tokens, labels, keys):
+    features = list(labels)
+    by_recording = tokens.groupby(keys)[features]
+    means = by_recording.mean().stack().rename("mean_value")
+    counts = by_recording.count().stack().rename("n_tokens")
+    summary = pd.concat([means, counts], axis=1, join="inner").rename_axis(
+        [*keys, "feature"]
+    ).reset_index()
+    summary["feature_label"] = summary["feature"].map(labels)
+    summary["feature"] = pd.Categorical(summary["feature"], categories=features, ordered=True)
+    return summary.sort_values(["feature", *keys])
+
+
+def voice_reference_deltas(summary, strata=()):
+    voices = perceptual_voice_matches()[["output_file", "timbre"]]
+    outputs = summary.loc[summary["group"].isin(TRANSFER_GROUPS)].copy()
+    outputs["output_file"] = outputs["audio"].map(lambda path: Path(path).name)
+    outputs = outputs.merge(voices, on="output_file", how="left", validate="many_to_one")
+    if outputs["timbre"].isna().any():
+        raise ValueError("Missing voice-reference mapping for a converted recording")
+    lookup = summary.loc[summary["group"].eq("timbre_reference")].set_index(
+        ["audio", "feature", *strata]
+    )["mean_value"]
+    outputs["reference"] = "voice_reference"
+    outputs["reference_audio"] = "source_audio/timbre_reference/" + outputs["timbre"] + ".wav"
+    reference_keys = pd.MultiIndex.from_frame(outputs[["reference_audio", "feature", *strata]])
+    outputs["reference_mean"] = lookup.reindex(reference_keys).to_numpy()
+    if not strata and outputs["reference_mean"].isna().any():
+        raise ValueError("Missing matched voice-reference means")
+    outputs = outputs.dropna(subset=["reference_mean"]).copy()
+    outputs["delta"] = outputs["mean_value"] - outputs["reference_mean"]
+    outputs["absolute_delta"] = outputs["delta"].abs()
+    return outputs.sort_values([*strata, "feature", "group", "audio"])
+
+
+def save_formant_voice_deltas(tokens):
+    formants = tokens[["audio", "group", "vowel", "F1_z", "F2_z"]].rename(
+        columns={"F1_z": "F1", "F2_z": "F2"}
+    )
+    means = recording_feature_means(formants, {"F1": "F1", "F2": "F2"},
+                                    ["vowel", "group", "audio"])
+    voice_reference_deltas(means, strata=("vowel",)).to_csv(
+        ANALYSIS / "results/f1_f2_by_vowel_feature_deltas.csv", index=False
+    )
+
+
 def plot_feature_deltas(summary, segment):
     labels = segment_feature_labels(segment)
-    voices = perceptual_voice_matches()[["output_file", "timbre", "source"]]
-    comparisons = {"timbre": ("voice_reference", "timbre_reference"),
-                   "source": ("accent_reference", "style_reference")}
-    outputs = summary[summary["group"].isin(list(PERCEPTUAL_GROUPS))]
-    outputs = outputs.assign(output_file=outputs["audio"].map(lambda path: Path(path).name))
-    outputs = outputs.merge(voices, on="output_file", how="left", validate="many_to_one")
-    lookup = summary[summary["group"].isin(REFERENCE_GROUPS)].set_index(["audio", "feature"])["mean_value"]
-    deltas = []
-    for column, (reference, directory) in comparisons.items():
-        paired = outputs.assign(
-            reference=reference,
-            reference_audio="source_audio/" + directory + "/" + outputs[column] + ".wav",
-        )
-        reference_keys = pd.MultiIndex.from_frame(paired[["reference_audio", "feature"]])
-        paired["reference_mean"] = lookup.reindex(reference_keys).to_numpy()
-        if paired["reference_mean"].isna().any():
-            raise ValueError(f"Missing paired {reference} means")
-        paired["delta"] = paired["mean_value"] - paired["reference_mean"]
-        paired["absolute_delta"] = paired["delta"].abs()
-        deltas.append(paired)
     table = ANALYSIS / "results" / f"{segment}_feature_deltas.csv"
+    plot_data = voice_reference_deltas(summary)
+    if plot_data.groupby(["feature", "group"], observed=True).ngroups != len(TRANSFER_GROUPS) * len(labels):
+        raise ValueError(f"Expected voice-reference deltas for both groups per {segment} metric")
+    plot_data["feature"] = pd.Categorical(plot_data["feature"], categories=labels, ordered=True)
+    plot_data.sort_values(["feature", "group", "audio"]).to_csv(table, index=False)
+    if segment == "vot":
+        return
     figure_name = "word_relative_energy.png" if segment == "word_relative_energy" else f"{segment}_feature_boxplots.png"
     figure = ANALYSIS / "figures" / figure_name
     figure.parent.mkdir(parents=True, exist_ok=True)
-    plot_data = pd.concat(deltas, ignore_index=True)
-    expected = len(PERCEPTUAL_GROUPS) * len(comparisons) * len(labels)
-    if plot_data.groupby(["feature", "group", "reference"], observed=True).ngroups != expected:
-        raise ValueError(f"Expected all {len(PERCEPTUAL_GROUPS) * len(comparisons)} comparisons per {segment} metric")
-    plot_data["feature"] = pd.Categorical(plot_data["feature"], categories=labels, ordered=True)
-    plot_data.sort_values(["feature", "group", "audio", "reference"]).to_csv(table, index=False)
-    y_label = ("Energy 100-400 Hz" if segment == "word_relative_energy"
-               else "Absolute difference from reference")
+    y_label = "Absolute difference from voice reference (within-gender SD)"
     subprocess.run(["Rscript", "--vanilla", "-", str(table), str(figure), y_label],
                    input=FEATURE_BOX_PLOT_R, text=True, check=True)
+
+
+def analyze_fricatives_by_sound(tokens, outliers):
+    features = list(FRICATIVE_FEATURES)
+    screened = tokens[["group", "audio", "phone"]].join(tokens[features].mask(outliers))
+    genders = recording_genders(screened["audio"])
+    screened[features] = gender_z_scores(screened[features], genders, screened["phone"])
+    screened = assign_transfer_groups(screened)
+    summary = recording_feature_means(screened, FRICATIVE_FEATURES, ["phone", "group", "audio"])
+    deltas = voice_reference_deltas(summary, strata=("phone",))
+    results = ANALYSIS / "results"
+    means_file = results / "fricative_by_sound_recording_means.csv"
+    deltas_file = results / "fricative_by_sound_feature_deltas.csv"
+    summary.to_csv(means_file, index=False)
+    deltas.to_csv(deltas_file, index=False)
+    plot_fricatives_by_sound(deltas_file)
+
+
+def plot_fricatives_by_sound(deltas_file):
+    sounds = pd.DataFrame([
+        {"phone": phone, "sound": f"/{symbol}/",
+         "voicing": "Voiced" if phone in VOICED_FRICATIVES else "Voiceless"}
+        for phone, symbol in FRICATIVE_SYMBOLS.items()
+    ])
+    figure = ANALYSIS / "figures/fricatives_by_sound.png"
+    y_label = "Absolute difference from voice reference (within-gender SD)"
+    with TemporaryDirectory() as scratch:
+        sound_file = Path(scratch) / "sounds.csv"
+        sounds.to_csv(sound_file, index=False)
+        subprocess.run(["Rscript", "--vanilla", "-", str(deltas_file), str(figure),
+                        y_label, str(sound_file)], input=FEATURE_BOX_PLOT_R, text=True, check=True)
 
 
 MATCH_ALPHA = 0.05
@@ -896,7 +1008,7 @@ WORD_ENERGY_FEATURES = {label: label for label in ("Vowels", "Sonorant group", "
 
 
 def plot_word_energy_deltas(summary):
-    means = summary.rename(columns={"phone_class": "feature", "mean_deficit_db": "mean_value"})
+    means = summary.rename(columns={"phone_class": "feature", "mean_deficit_z": "mean_value"})
     means["feature_label"] = means["feature"].map(WORD_ENERGY_FEATURES)
     plot_feature_deltas(means, "word_relative_energy")
 
@@ -975,9 +1087,12 @@ def analyze_word_relative_energy(jobs, workers, mfa_options):
 def summarize_word_energy(tokens):
     # Screen within recording groups, then relabel outputs with their perceptual group.
     outliers = phone_feature_outliers(tokens, ["deficit_db"])["deficit_db"]
-    kept = expand_perceptual_groups(tokens.loc[~outliers])
+    kept = assign_transfer_groups(tokens.loc[~outliers])
+    kept["deficit_z"] = gender_z_scores(
+        kept[["deficit_db"]], recording_genders(kept["audio"]), kept["phone_class"]
+    )["deficit_db"]
     summary = kept.groupby(["group", "audio", "phone_class"], as_index=False).agg(
-        mean_deficit_db=("deficit_db", "mean"), n_tokens=("deficit_db", "size")
+        mean_deficit_z=("deficit_z", "mean"), n_tokens=("deficit_z", "size")
     )
     table = ANALYSIS / "results/word_relative_energy_recording_means.csv"
     summary.to_csv(table, index=False)
@@ -986,7 +1101,7 @@ def summarize_word_energy(tokens):
           f"across {summary.audio.nunique()} recordings after k=3 MAE filtering", flush=True)
 
 
-VOT_FEATURES = {"vot_ms": "VOT (ms)"}
+VOT_FEATURES = {"vot_ms": "VOT"}
 VOICELESS_STOPS = {"P", "T", "K"}
 # Function words are usually reduced and unaspirated in running speech, and the
 # aligner gives them a stressed vowel only for some speakers.
@@ -1068,9 +1183,10 @@ def analyze_vot(jobs, workers, mfa_options):
 def summarize_vot(tokens):
     # Screen within recording groups, then relabel outputs with their perceptual group.
     outliers = phone_feature_outliers(tokens, ["vot_ms"])["vot_ms"]
-    kept = expand_perceptual_groups(tokens.loc[~outliers])
+    kept = assign_transfer_groups(tokens.loc[~outliers])
+    kept["vot_z"] = gender_z_scores(kept[["vot_ms"]], recording_genders(kept["audio"]))["vot_ms"]
     summary = kept.groupby(["group", "audio"], as_index=False).agg(
-        mean_value=("vot_ms", "mean"), n_tokens=("vot_ms", "size")
+        mean_value=("vot_z", "mean"), n_tokens=("vot_z", "size")
     ).assign(feature="vot_ms", feature_label=VOT_FEATURES["vot_ms"])
     summary.to_csv(ANALYSIS / "results/vot_recording_means.csv", index=False)
     plot_feature_deltas(summary, "vot")

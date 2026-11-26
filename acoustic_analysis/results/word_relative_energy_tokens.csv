@@ -1789,6 +1789,205 @@ openvoice,source_audio/openvoice_output/timbre-hindi19__2206__source-english584_
 openvoice,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,station,EY,Vowels,23010.0,23120.001,0.0
 openvoice,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,station,SH,Obstruents,23120.001,23230.0,11.970296887361776
 openvoice,source_audio/openvoice_output/timbre-hindi19__2206__source-english584__2197__openvoice.wav,station,AH,Vowels,23230.0,23260.0,24.593580324428665
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,please,P,Obstruents,450.0,490.0,35.68949878693614
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,please,L,Sonorant group,490.0,530.0,0.5070137368515404
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,please,IY,Vowels,530.0,610.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,please,Z,Obstruents,610.0,690.0,7.679589184305982
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,call,K,Sonorant group,690.0,810.0,14.839273484223177
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,call,AA,Vowels,810.0,860.0,0.7937031308895754
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,call,L,Sonorant group,860.0,920.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,stella,S,Obstruents,920.0,1050.0,9.002424632752117
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,stella,T,Obstruents,1050.0,1120.0,8.401830641290928
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,stella,EH,Vowels,1120.0,1200.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,stella,L,Sonorant group,1200.0,1300.0,1.07791416482128
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,stella,AH,Vowels,1300.0,1470.0,5.331326750720592
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,ask,AE,Vowels,1780.0,1890.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,ask,S,Obstruents,1890.0,1970.0,0.17244375962825842
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,ask,K,Sonorant group,1970.0,2029.9999999999998,26.566394967577658
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,her,HH,Obstruents,2029.9999999999998,2060.0,2.9266664425719426
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,her,ER,Vowels,2060.0,2130.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,to,T,Obstruents,2130.0,2160.0,2.0251839882020093
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,to,AH,Vowels,2160.0,2210.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,bring,B,Obstruents,2210.0,2290.0,0.4762760326210582
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,bring,R,Sonorant group,2290.0,2330.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,bring,IH,Vowels,2330.0,2380.0,0.5910596889872792
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,these,DH,Obstruents,2460.0,2490.0,0.8153812746522604
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,these,IY,Vowels,2490.0,2540.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,these,Z,Obstruents,2540.0,2610.0,0.5777287945982579
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,things,TH,Obstruents,2610.0,2700.0,18.995373375340137
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,things,IH,Vowels,2700.0,2750.0,3.720989192644936
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,things,Z,Obstruents,2830.0,2900.0,2.959729834064028
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,with,W,Sonorant group,2900.0,2940.0,3.8369127637551514
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,with,IH,Vowels,2940.0,2970.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,with,DH,Obstruents,2970.0,3050.0,1.2317535653030873
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,her,HH,Obstruents,3050.0,3080.0,2.245232313775503
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,her,ER,Vowels,3080.0,3140.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,from,F,Obstruents,3140.0,3230.0,6.1673832225445935
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,from,ER,Vowels,3230.0,3270.0,3.974712575687107
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,the,DH,Obstruents,3370.0,3400.0,0.06144945894627796
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,the,AH,Vowels,3400.0,3430.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,store,S,Obstruents,3430.0,3550.0,7.63054621812983
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,store,T,Obstruents,3550.0,3620.0,7.287745050929416
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,store,AO,Vowels,3620.0,3730.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,store,R,Sonorant group,3730.0,3910.0,9.659989874605962
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,six,S,Obstruents,4270.0,4430.0,15.687082018684542
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,six,IH,Vowels,4430.0,4480.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,six,K,Sonorant group,4480.0,4540.0,7.728294703740509
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,six,S,Obstruents,4540.0,4590.0,26.241462314426343
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,spoons,S,Obstruents,4590.0,4630.0,45.19049963650549
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,spoons,P,Obstruents,4630.0,4720.0,16.51124259048946
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,spoons,UW,Vowels,4720.0,4770.0,0.16336617875671067
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,spoons,Z,Obstruents,4880.0,4950.0,8.749232963876814
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,of,AH,Vowels,4950.0,4990.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,of,V,Obstruents,4990.0,5020.0,9.253923316444556
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,fresh,F,Obstruents,5020.0,5110.0,15.819320641294851
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,fresh,R,Sonorant group,5110.0,5150.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,fresh,EH,Vowels,5150.0,5210.0,0.16892511928645604
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,fresh,SH,Obstruents,5210.0,5300.0,0.3125650492342089
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,snow,S,Obstruents,5300.0,5390.0,31.642477643269977
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,snow,OW,Vowels,5440.0,5540.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,peas,P,Obstruents,5540.0,5660.0,4.374270260452597
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,peas,IY,Vowels,5660.0,5810.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,peas,Z,Obstruents,5810.0,5930.0,2.7719702835804227
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,five,F,Obstruents,6190.0,6220.0,18.301620868152852
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,five,AY,Vowels,6220.0,6360.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,five,V,Obstruents,6360.0,6440.0,1.274636197976342
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,thick,TH,Obstruents,6440.0,6490.0,19.630935461076284
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,thick,IH,Vowels,6490.0,6540.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,thick,K,Sonorant group,6540.0,6600.0,6.328255191532676
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,slabs,S,Obstruents,6600.0,6720.0,15.818041411010618
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,slabs,L,Sonorant group,6720.0,6760.0,4.850563305283458
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,slabs,AE,Vowels,6760.0,6860.0,0.2774799990056849
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,slabs,B,Obstruents,6860.0,6940.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,slabs,Z,Obstruents,6940.0,7020.0,5.812323553010316
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,of,AH,Vowels,7020.0,7050.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,of,V,Obstruents,7050.0,7110.0,13.790697125839216
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,blue,B,Obstruents,7110.0,7140.0,26.96043046224959
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,blue,L,Sonorant group,7140.0,7170.0,5.200584633614106
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,blue,UW,Vowels,7170.0,7270.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,cheese,CH,Obstruents,7270.0,7420.0,2.965773924354238
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,cheese,IY,Vowels,7420.0,7560.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,cheese,Z,Obstruents,7560.0,7670.0,6.44878334874268
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,and,AE,Vowels,7700.0,7750.0,5.844530938586615
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,and,D,Obstruents,7790.0,7820.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,maybe,EY,Vowels,7860.0,7960.0,2.738324376190249
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,maybe,B,Obstruents,7960.0,8010.0,5.189284292184546
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,maybe,IY,Vowels,8010.0,8060.000000000001,5.907269834384643
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,a,AH,Vowels,8060.000000000001,8109.999999999999,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,snack,S,Obstruents,8109.999999999999,8230.0,4.91365821718729
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,snack,AE,Vowels,8280.0,8370.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,snack,K,Sonorant group,8370.0,8480.0,4.389993434126865
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,for,F,Obstruents,8480.0,8510.0,33.74168949607832
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,for,ER,Vowels,8510.0,8560.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,her,HH,Obstruents,8560.0,8640.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,her,ER,Vowels,8640.0,8690.0,1.7602558506194725
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,brother,B,Obstruents,8690.0,8760.0,2.4425743808780496
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,brother,R,Sonorant group,8760.0,8800.0,1.8020317572001687
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,brother,AH,Vowels,8800.0,8850.0,1.876302375038101
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,brother,DH,Obstruents,8850.0,8910.0,1.2569017939676144
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,brother,ER,Vowels,8910.0,8960.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,bob,B,Obstruents,8960.0,9060.0,1.6054604426058035
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,bob,AA,Vowels,9060.0,9250.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,bob,B,Obstruents,9250.0,9350.0,2.859343538436022
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,we,W,Sonorant group,9730.0,9790.0,0.9223450335956045
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,we,IY,Vowels,9790.0,9830.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,also,AA,Vowels,9830.0,9900.0,5.8555861640621245
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,also,L,Sonorant group,9900.0,9940.0,3.7753131189931253
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,also,S,Obstruents,9940.0,10060.0,6.206372860616042
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,also,OW,Vowels,10060.0,10110.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,need,IY,Vowels,10170.0,10250.0,3.4299784647522102
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,need,D,Obstruents,10250.0,10280.0,9.031736809707667
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,a,AH,Vowels,10280.0,10320.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,small,S,Obstruents,10320.0,10440.0,4.704278388766291
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,small,AA,Vowels,10480.0,10550.0,1.7823081837968289
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,small,L,Sonorant group,10550.0,10590.0,1.5013592911273577
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,plastic,P,Obstruents,10590.0,10680.0,5.438742643700543
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,plastic,L,Sonorant group,10680.0,10730.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,plastic,AE,Vowels,10730.0,10810.0,0.09018155015672846
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,plastic,S,Obstruents,10810.0,10920.0,1.4671355582663992
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,plastic,T,Obstruents,10920.0,10960.0,4.374070492271272
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,plastic,IH,Vowels,10960.0,11000.0,1.9093659279318231
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,plastic,K,Sonorant group,11000.0,11060.0,7.1670157737122295
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,snake,S,Obstruents,11060.0,11170.0,25.48117774202268
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,snake,EY,Vowels,11220.0,11320.0,0.1311381271133456
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,snake,K,Sonorant group,11320.0,11400.0,7.336810034695155
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,and,AH,Vowels,11400.0,11440.0,1.2070221129005958
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,and,D,Obstruents,11470.0,11500.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,a,AH,Vowels,11500.0,11530.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,big,B,Obstruents,11530.0,11610.0,8.80273232186002
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,big,IH,Vowels,11610.0,11670.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,big,G,Obstruents,11670.0,11750.0,2.816992735337358
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,toy,T,Obstruents,11750.0,11840.0,19.776014762877047
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,toy,OY,Vowels,11840.0,11990.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,frog,F,Obstruents,11990.0,12110.0,14.191941494823062
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,frog,R,Sonorant group,12110.0,12160.0,2.8716803742965666
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,frog,AA,Vowels,12160.0,12260.0,4.530712196474717
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,frog,G,Obstruents,12260.0,12380.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,for,F,Obstruents,12380.0,12430.0,24.206625584525455
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,for,ER,Vowels,12430.0,12460.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,the,DH,Obstruents,12460.0,12500.0,3.573790198932379
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,the,AH,Vowels,12500.0,12540.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,kids,K,Sonorant group,12540.0,12670.0,6.942579590704021
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,kids,IH,Vowels,12670.0,12800.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,kids,D,Obstruents,12800.0,12880.0,8.177931887423675
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,kids,Z,Obstruents,12880.0,12980.0,27.39684617865197
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,she,SH,Obstruents,13270.0,13380.0,22.225844201396555
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,she,IY,Vowels,13380.0,13440.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,can,K,Sonorant group,13440.0,13480.0,9.312065267972365
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,can,AH,Vowels,13480.0,13510.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,scoop,S,Obstruents,13580.0,13640.0,13.319143563971394
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,scoop,K,Sonorant group,13640.0,13710.0,26.85267968811766
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,scoop,UW,Vowels,13710.0,13780.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,scoop,P,Obstruents,13780.0,13870.0,12.712441298857811
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,these,DH,Obstruents,13870.0,13910.0,3.831752575377834
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,these,IY,Vowels,13910.0,13970.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,these,Z,Obstruents,13970.0,14070.0,2.8018731174937983
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,things,TH,Obstruents,14070.0,14130.0,19.762004785620896
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,things,IH,Vowels,14130.0,14200.0,4.783311071587889
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,things,Z,Obstruents,14270.0,14350.0,0.5430944741838104
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,into,IH,Vowels,14350.0,14400.0,1.804527142677827
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,into,T,Obstruents,14440.0,14470.0,3.391040506545977
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,into,AH,Vowels,14470.0,14510.0,4.1551940313506535
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,three,TH,Obstruents,14510.0,14600.0,9.534692691000146
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,three,R,Sonorant group,14600.0,14640.0,1.7021264544698553
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,three,IY,Vowels,14640.0,14710.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,red,R,Sonorant group,14710.0,14780.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,red,EH,Vowels,14780.0,14870.0,1.0179655907576475
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,red,D,Obstruents,14870.0,14970.0,7.240669199358322
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,bags,B,Obstruents,14970.0,15000.0,7.027082347356341
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,bags,AE,Vowels,15000.0,15200.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,bags,G,Obstruents,15200.0,15260.0,2.451170223193074
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,bags,Z,Obstruents,15260.0,15330.0,21.357516768526352
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,and,AE,Vowels,15330.0,15420.0,9.7326502093267
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,and,D,Obstruents,15460.0,15490.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,we,W,Sonorant group,15490.0,15520.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,we,IY,Vowels,15520.0,15550.0,0.07739523386004521
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,will,W,Sonorant group,15550.0,15580.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,will,AH,Vowels,15580.0,15590.0,0.540193734866385
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,will,L,Sonorant group,15590.0,15630.0,0.3180420508065609
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,go,G,Obstruents,15630.0,15720.0,7.426884384534759
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,go,OW,Vowels,15720.0,15820.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,meet,IY,Vowels,15920.0,16000.0,0.5865377846483852
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,meet,T,Obstruents,16000.0,16040.001,5.675993186272038
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,her,HH,Obstruents,16040.001,16120.000999999998,3.7166746052569977
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,her,ER,Vowels,16120.000999999998,16170.000000000002,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,wednesday,W,Sonorant group,16170.000000000002,16250.0,2.5055358981977918
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,wednesday,EH,Vowels,16250.0,16309.999000000002,6.853891257151105
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,wednesday,Z,Obstruents,16389.999,16459.999,2.320150225966799
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,wednesday,D,Obstruents,16459.999,16530.001,4.606961143689283
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,wednesday,EY,Vowels,16530.001,16620.001,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,at,AE,Vowels,16620.001,16650.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,at,T,Obstruents,16650.0,16709.999,6.922992208145153
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,the,DH,Obstruents,16709.999,16750.0,6.589902767159742
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,the,AH,Vowels,16750.0,16780.001,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,train,T,Obstruents,16780.001,16879.999,12.049743660306547
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,train,R,Sonorant group,16879.999,16930.0,0.0
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,train,EY,Vowels,16930.0,17010.0,0.24599251966744617
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,station,S,Obstruents,17059.999,17150.0,8.28407781021378
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,station,T,Obstruents,17150.0,17209.999,8.026496275454207
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,station,EY,Vowels,17209.999,17309.999,2.4470952699029525
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,station,SH,Obstruents,17309.999,17440.001,6.42969896285387
+openvoice,source_audio/openvoice_output/timbre-hindi7__867__source-english200__667__openvoice.wav,station,AH,Vowels,17440.001,17480.0,5.512475451749253
 seedvc,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,please,P,Obstruents,450.0,510.0,42.51908899332415
 seedvc,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,please,L,Sonorant group,510.0,550.0,0.2912341717962974
 seedvc,source_audio/seed_vc_output/timbre-gujarati16__2558__source-english200__667__seed_vc.wav,please,IY,Vowels,550.0,630.0,0.0
